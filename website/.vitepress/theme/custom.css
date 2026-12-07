@@ -1,0 +1,116 @@
+:root {
+  --vp-c-brand-1: #2563eb;
+  --vp-c-brand-2: #1d4ed8;
+  --vp-c-brand-3: #3b82f6;
+  --vp-c-brand-soft: rgba(37, 99, 235, 0.12);
+  --vp-font-family-base: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+}
+
+.dark {
+  --vp-c-brand-1: #60a5fa;
+  --vp-c-brand-2: #93c5fd;
+  --vp-c-brand-3: #3b82f6;
+  --vp-c-brand-soft: rgba(96, 165, 250, 0.16);
+}
+
+/* Comfortable Chinese reading rhythm */
+.vp-doc {
+  font-size: 15.5px;
+  line-height: 1.8;
+}
+
+.vp-doc p {
+  line-height: 1.85;
+  margin: 14px 0;
+}
+
+.vp-doc li {
+  line-height: 1.78;
+}
+
+/* Prevent long reference URLs from overflowing viewport */
+.vp-doc a,
+.vp-doc li {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.vp-doc table {
+  display: block;
+  overflow-x: auto;
+  width: 100%;
+}
+
+/* Subtle metadata bar at top of articles */
+.gulou-meta-bar {
+  margin-bottom: 20px;
+  padding: 12px 14px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  background: var(--vp-c-bg-soft);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.gulou-meta-pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.gulou-pill {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--vp-c-default-soft);
+  color: var(--vp-c-text-2);
+  font-size: 12px;
+}
+
+.gulou-pill-draft {
+  background: var(--vp-c-warning-soft);
+  color: var(--vp-c-warning-1);
+}
+
+.gulou-meta-link {
+  margin-left: auto;
+  color: var(--vp-c-text-2);
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.gulou-meta-link:hover {
+  color: var(--vp-c-brand-1);
+}
+
+.gulou-source-note {
+  margin-top: 8px;
+  color: var(--vp-c-text-2);
+  font-size: 12.5px;
+}
+
+.gulou-source-note summary {
+  cursor: pointer;
+  color: var(--vp-c-text-2);
+}
+
+.gulou-source-note p {
+  margin: 6px 0 0;
+}
+
+.gulou-health-hint {
+  margin: 8px 0 0;
+  color: var(--vp-c-text-3);
+  font-size: 12px;
+}
+
+/* Make sidebar tree easy to scan when expanded */
+.VPSidebarItem.level-0 > .item > .text {
+  font-weight: 650;
+}
+
+.VPHomeHero .image-src {
+  border-radius: 24px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+}

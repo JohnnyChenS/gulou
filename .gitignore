@@ -15,6 +15,9 @@ node_modules/
 
 # Build artifacts
 website/site/
+website/content/
+website/.vitepress/cache/
+website/.vitepress/generated/
 word/docx/
 
 # Misc

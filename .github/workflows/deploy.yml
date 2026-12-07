@@ -36,9 +36,9 @@ jobs:
         working-directory: website
         run: BASE_PATH=/ npm run build
 
-      - name: Check content and reading routes
+      - name: Verify built site
         working-directory: website
-        run: npm run check:all
+        run: npm run verify
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
