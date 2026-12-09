@@ -67,7 +67,16 @@
    - `stages/家庭期（25-45岁）/育儿指导/0-3岁/日常护理/diaper-changing-01.md` ✅
    - `stages/家庭期（25-45岁）/育儿指导/0-3岁/日常护理/colic-relief-01.md` ✅
    - `stages/家庭期（25-45岁）/育儿指导/0-3岁/日常护理/bathing-care-01.md` ✅
-3. **其余 170 篇**
+3. **第三批（第 7–9 章 + 产后调适与 0–3 发展基础 5 篇 — 已全部完成并通检，YAML / `agent_use` 零改动）**
+   - `paths/parenting/new-parent/07-recovery-and-rhythm.md` ✅
+   - `paths/parenting/new-parent/08-reading-baby-signals.md` ✅
+   - `paths/parenting/new-parent/09-care-and-connection.md` ✅
+   - `stages/家庭期（25-45岁）/育儿指导/父母自身/产后调适/sleep-deprivation-01.md` ✅
+   - `stages/家庭期（25-45岁）/育儿指导/父母自身/产后调适/postpartum-depression-01.md` ✅
+   - `stages/家庭期（25-45岁）/育儿指导/父母自身/产后调适/parental-wellbeing-01.md` ✅
+   - `stages/家庭期（25-45岁）/育儿指导/0-3岁/认知与心理/attachment-01.md` ✅
+   - `stages/家庭期（25-45岁）/育儿指导/0-3岁/身体能力/gross-motor-01.md` ✅
+4. **其余篇章**
    - 暂不批量重刷，按实际阅读反馈与优先级逐批推进。
 
 ---
