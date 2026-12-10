@@ -76,7 +76,15 @@
    - `stages/家庭期（25-45岁）/育儿指导/父母自身/产后调适/parental-wellbeing-01.md` ✅
    - `stages/家庭期（25-45岁）/育儿指导/0-3岁/认知与心理/attachment-01.md` ✅
    - `stages/家庭期（25-45岁）/育儿指导/0-3岁/身体能力/gross-motor-01.md` ✅
-4. **其余篇章**
+4. **第四批（新手父母主线入口 + 第 10–15 章 — 至此 15 章主线 100% 完成并通检）**
+   - `paths/parenting/new-parent/_index.md` ✅
+   - `paths/parenting/new-parent/10-six-weeks-to-three-months.md` ✅
+   - `paths/parenting/new-parent/11-three-to-six-months.md` ✅
+   - `paths/parenting/new-parent/12-six-to-twelve-months.md` ✅
+   - `paths/parenting/new-parent/13-twelve-to-eighteen-months.md` ✅
+   - `paths/parenting/new-parent/14-eighteen-to-twenty-four-months.md` ✅
+   - `paths/parenting/new-parent/15-twenty-four-to-thirty-six-months.md` ✅
+5. **其余篇章**
    - 暂不批量重刷，按实际阅读反馈与优先级逐批推进。
 
 ---
