@@ -59,6 +59,9 @@ stage_name: 学龄初
 | 想买东西、零花钱和储蓄 | [花钱和存钱](认知与心理/money-concepts-01.md) |
 | 说不清事情、复述或表达观点 | [口头表达能力](认知与心理/oral-expression-01.md) |
 | 屏幕和电子游戏规则 | [屏幕与电子游戏管理](认知与心理/screen-game-management-01.md) |
+| 早餐营养、防超重、六龄齿与恒牙外伤 | [学龄期营养、防超重与换牙期护牙](身体能力/nutrition-oral-care-01.md) |
+| 怀疑孩子在学校受欺负、被起外号或孤立 | [校园欺凌识别、应对与自我保护](认知与心理/bullying-prevention-01.md) |
+| 写作业极度分心、跳行漏字，怀疑 ADHD 或学习困难 | [注意力、阅读与发育差异观察](认知与心理/learning-attention-differences-01.md) |
 
 ## 学完这一阶段并不等于什么
 
