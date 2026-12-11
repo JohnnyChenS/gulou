@@ -51,3 +51,4 @@ source_check_note: 本章依据列明的公开资料，结合既有自主行动�
 - [CDC：18 个月里程碑](https://www.cdc.gov/act-early/milestones/18-months.html)
 - [CDC：2 岁里程碑](https://www.cdc.gov/act-early/milestones/2-years.html)
 - [自主行动与边界](../认知与心理/autonomy-01.md) · [自我与自主意识萌芽](../认知与心理/self-awareness-01.md) · [假装、替代与生活游戏](../认知与心理/symbolic-thinking-01.md) · [婴幼儿屏幕管理](../认知与心理/screen-time-01.md)
+- [如厕准备与过渡（1.5–3 岁）](../日常护理/toilet-readiness-01.md) · [1–6 岁均衡饮食、挑食与护牙](../../3-6岁/身体能力/nutrition-oral-care-01.md)

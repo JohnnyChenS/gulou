@@ -52,4 +52,5 @@ source_check_note: 本章依据列明的公开资料，结合既有学习基础�
 - [CDC：30 个月里程碑](https://www.cdc.gov/act-early/milestones/30-months.html)
 - [CDC：3 岁里程碑](https://www.cdc.gov/act-early/milestones/3-years.html)
 - [早期阅读探索](../认知与心理/early-reading-01.md) · [学习与探索的地基](../认知与心理/learning-foundations-01.md) · [共情与亲社会行为萌芽](../认知与心理/empathy-01.md)
+- [如厕准备与过渡（1.5–3 岁）](../日常护理/toilet-readiness-01.md) · [入园适应与分离焦虑](../../3-6岁/认知与心理/kindergarten-transition-01.md)
 - [3–6 岁学龄前路线](../../3-6岁/_index.md)

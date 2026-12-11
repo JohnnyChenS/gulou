@@ -67,4 +67,5 @@ source_check_note: 依据本章列明的公开资料和既有口部运动与进�
 - [NHS：Choking 与 gagging](https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/choking-and-gagging-on-food/)
 - [CDC：6 个月发展观察](https://www.cdc.gov/act-early/milestones/6-months.html)
 - [口部运动与进食](../身体能力/oral-motor-01.md) · [精细动作](../身体能力/fine-motor-01.md) · [客体持续与寻找](../认知与心理/object-permanence-01.md)
+- [儿童居家与出行安全（0–6 岁）](../日常护理/home-travel-safety-01.md)
 - [母婴急症求助卡](../../emergency-safety.md#safety)
