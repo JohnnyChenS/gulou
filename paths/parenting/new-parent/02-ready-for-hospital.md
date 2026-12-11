@@ -3,9 +3,9 @@ page_type: reading-chapter
 topic: 准备去医院：认识临产信号
 age_range: 临近分娩至临产
 review_status: draft
-source_content: stages/家庭期（25-45岁）/育儿指导/quick-start.md
+source_content: references/early-parenthood-care.md
 source_checked_at: inherited-2026-09-17
-source_check_note: 重编依据 quick-start.md 的 2026-09-17 资料记录；本章表述和编排尚未逐条核验，尚未完成专业复核。
+source_check_note: 依据 references/early-parenthood-care.md 汇集的 2026-09-17 公开资料整理；尚未完成专业复核。
 ---
 
 # 第二章：准备去医院，认识临产信号
@@ -18,7 +18,7 @@ source_check_note: 重编依据 quick-start.md 的 2026-09-17 资料记录；本
 > - 没满 37 周就疑似破水或规律宫缩；
 > - 破水流出绿褐色液体，或带明显臭味。
 >
-> **别靠喝甜水、听家用胎心仪或睡一觉来“再观察看看”。** 危急症状直接看[安全信号与求助入口](../../../stages/家庭期（25-45岁）/育儿指导/quick-start.md#safety)。
+> **别靠喝甜水、听家用胎心仪或睡一觉来“再观察看看”。** 危急症状直接看[母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)。
 
 ## 一、三种常见信号，记清楚再打电话
 
@@ -34,7 +34,7 @@ source_check_note: 重编依据 quick-start.md 的 2026-09-17 资料记录；本
 > 2. 出现什么情况必须立刻出发？
 > 3. 这段时间能不能正常吃喝、走动？
 
-把这三句问清楚，在家等才心里有底，不用干熬着乱猜。
+把这三句问清楚，在家等才心里有底。**绝不自行用药、偏方或刺激乳头催产。**
 
 ## 二、待产包按 3 个袋子装，陪产人要找得到
 
@@ -42,7 +42,7 @@ source_check_note: 重编依据 quick-start.md 的 2026-09-17 资料记录；本
 
 1. **随身证件袋**：身份证、医保卡、产检本、用药和过敏清单，手机和充电器放最上层。
 2. **妈妈袋**：换洗衣物、产妇卫生巾、防滑拖鞋和洗漱用品。
-3. **宝宝袋**：出院衣服、包被和医院要求带的小件。
+3. **宝宝袋**：出院衣服、包被和医院要求带的小件。乘车回家的安全座椅提前装在车上，别等出院才研究。
 
 出发前让陪产人亲手摸一遍：三个袋子放哪、夜间急诊门怎么进、上路后谁通知家里、家里宠物或老人谁照看。
 
@@ -68,6 +68,6 @@ source_check_note: 重编依据 quick-start.md 的 2026-09-17 资料记录；本
 
 ### 需要时再查
 
-- [临产信号与何时联系医院](../../../stages/家庭期（25-45岁）/育儿指导/quick-start.md#before-four-weeks)
+- [母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)
 - [NHS：临产信号](https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/)
-- [产前两个月到宝宝六个月：安全信号](../../../stages/家庭期（25-45岁）/育儿指导/quick-start.md#safety)
+- [NHS：待产包清单](https://www.nhs.uk/start-for-life/pregnancy/preparing-for-labour-and-birth/hospital-bag-checklist/)

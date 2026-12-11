@@ -3,7 +3,7 @@ page_type: reading-chapter
 topic: 六周至三个月：把互动放进清醒时间
 age_range: 6周至3个月
 review_status: draft
-source_content: stages/家庭期（25-45岁）/育儿指导/quick-start.md
+source_content: references/early-parenthood-care.md
 source_checked_at: 2026-10-06
 source_check_note: 核对 AAP 婴儿发热与急救求助说明，并按2026年版国家免疫程序及疾控五联说明补充接种安排；互动与睡眠资料沿用原章节，尚未完成逐条专业复核。
 ---
@@ -18,7 +18,7 @@ source_check_note: 核对 AAP 婴儿发热与急救求助说明，并按2026年�
 > - **立刻急救**：呼吸费力、嘴唇或舌头发蓝灰、叫不醒、没反应或抽搐（[AAP 儿童急救说明](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-to-Call-Emergency-Medical-Services-EMS.aspx)）。
 > - **3 个月以内发烧**：肛温 ≥ **38°C**，即使看起来精神还行，也立刻联系儿科。拿不准体温或宝宝状态不对，直接找医生，别干等量出一个数字（[AAP 婴儿发热指导](https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/Fever-and-Your-Baby.aspx)）。
 >
-> 完整清单见[安全信号与求助入口](../../../stages/家庭期（25-45岁）/育儿指导/quick-start.md#safety)。早产、住过院或特殊喂养宝宝按主管医生方案走。
+> 完整清单见[母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)。早产、住过院或特殊喂养宝宝按主管医生方案走。
 
 ## 一、抓住清醒舒服的几分钟，聊上两句
 
@@ -33,6 +33,7 @@ source_check_note: 核对 AAP 婴儿发热与急救求助说明，并按2026年�
 - **白天和夜里**：白天拉开窗帘、保持家里正常声响，把说话、换尿布和活动放进清醒时段。夜里开小夜灯、少逗玩，喂完换完直接放回床（别擅自取消医护交代的夜奶）。
 - **清醒趴玩**：宝宝状态好、大人全程看着时，一天分几次短时趴着玩。把玩具放他看得到的地方，让他自己转头或伸手。**别硬拽手臂、别拿枕头垫着**，累了或哭了马上停。
 - **睡眠底线不变**：每次睡觉依然仰卧，放在平坦坚实的独立婴儿床里。
+- **维生素 D 与喝水**：出生后尽早和儿保确认维生素 D 方案——国家卫健委建议 400–800 IU/日，CDC 常用建议为 400 IU/日，**两者不要叠加**，选儿保确认的一套即可。别自己乱加钙或叠加 AD 和 D，也别拿晒太阳替代。6 个月以内健康宝宝吃母乳或配方奶即可，通常不需额外喂水、果汁或米汤（[国家卫健委](https://www.nhc.gov.cn/fys/c100078/202007/6a8527b3e5fa48288448ca39ef6254e3.shtml)、[CDC 维生素 D](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html)）。
 
 ## 三、把 2 月龄接种记进家庭日历
 
@@ -61,4 +62,4 @@ source_check_note: 核对 AAP 婴儿发热与急救求助说明，并按2026年�
 - [接种方案比较：五联、单独 Hib 和其他自费疫苗](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/日常护理/vaccination-guide-01.md)
 - [CDC：2 个月发展观察](https://www.cdc.gov/act-early/milestones/2-months.html)
 - [AAP：仰卧睡与清醒趴玩](https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Back-to-Sleep-Tummy-to-Play.aspx)
-- [照料手册：满月后至 3 个月](../../../stages/家庭期（25-45岁）/育儿指导/quick-start.md#months-one-three)
+- [母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)

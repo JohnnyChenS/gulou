@@ -3,7 +3,7 @@ page_type: reading-chapter
 topic: 妈妈的恢复与家庭节奏
 age_range: 产后第2–6周
 review_status: draft
-source_content: stages/家庭期（25-45岁）/育儿指导/quick-start.md
+source_content: references/early-parenthood-care.md
 source_checked_at: "2026-10-05"
 source_check_note: 核对了本章列明的 NHS 产后恢复、复查、心理支持及 CDC 警示和饮食资料；尚未完成专业复核，不等于临床审定。
 ---
@@ -20,7 +20,7 @@ source_check_note: 核对了本章列明的 NHS 产后恢复、复查、心理�
 > - 突然出现幻觉、妄想、严重混乱、异常兴奋且几乎不睡；
 > - 出现伤害自己或宝宝的念头：**立刻让可信任的人接手宝宝并求助，绝不让本人独处。**
 >
-> 中国大陆拨 **120**，院内按呼叫铃，完整清单见[安全信号与求助入口](../../../stages/家庭期（25-45岁）/育儿指导/quick-start.md#safety)（[CDC 产妇警示信号](https://www.cdc.gov/hearher/maternal-warning-signs/index.html)）。
+> 中国大陆拨 **120**，院内按呼叫铃，完整清单见[母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)（[CDC 产妇警示信号](https://www.cdc.gov/hearher/maternal-warning-signs/index.html)）。
 
 ## 一、把妈妈的状态写进每一次交班
 
@@ -40,7 +40,9 @@ source_check_note: 核对了本章列明的 NHS 产后恢复、复查、心理�
 | **恶露**（产后阴道排出的血和分泌物） | 头几天偏红偏多，之后慢慢变少变淡；用卫生巾勤换，恢复期不用卫生棉条、不冲洗阴道 | 突然大增、**1 小时浸透一片以上卫生巾**、排出鸡蛋大血块（伴头晕心慌走急救，别硬凑满 1 小时）；恶臭、发烧 ≥ 38°C 或剧烈腹痛 |
 | **会阴 / 剖宫产伤口** | 会阴撕裂或侧切按教法清水轻洗拍干，按方案止痛；剖宫产按出院说明护好敷料，别乱涂药、热敷或拿束腹带猛勒 | 疼痛越来越重、明显红肿、流脓、裂开或发臭 |
 | **排尿、排便与盆底** | 逐步恢复喝水、吃饭和轻柔走动；别憋尿、别屏气硬拉，别自己盲目加练盆底肌 | 尿不出、尿痛、顽固便秘，或漏尿、下坠感影响生活（早点看医生，别硬等复查日） |
-| **乳房** | 涨奶、漏奶常见；别暴力揉压、别过量猛挤，也别突然断喂 | 持续乳头疼、局部红热痛、硬块加重；尤其伴发烧、寒战、浑身难受，**当天看医生**（[NHS 乳腺炎](https://www.nhs.uk/conditions/mastitis/)） |
+| **乳房** | 涨奶、漏奶常见；硬块不适可按需喂养并隔布冷敷，绝不暴力揉压或突然停喂 | 持续乳头疼、局部红热痛、硬块加重；尤其伴发烧、寒战、浑身难受，**当天看医生**（[NHS 乳腺炎](https://www.nhs.uk/conditions/mastitis/)） |
+
+身体允许且有人防滑协助时，可以正常淋浴、洗头和刷牙，不必整个月子不洗不通风。恢复性生活看妈妈意愿和伤口情况；**没来月经、还在喂奶照样可能怀孕**，复查时记得和医生定好避孕方式（[NHS 产后避孕](https://www.nhs.uk/baby/support-and-services/sex-and-contraception-after-birth/)）。
 
 每个人的恢复速度差很多，别拿“满六周”当恢复考试。只要疼痛在加重，或已经挡住你吃饭、排尿、睡觉和带娃，就值得找医生看。
 
@@ -59,7 +61,7 @@ source_check_note: 核对了本章列明的 NHS 产后恢复、复查、心理�
 
 ## 四、吃上热饭、睡上整觉、照顾好情绪
 
-- **好好吃饭**：普通、多样的三餐就行——主食 + 肉蛋奶豆 + 蔬果，**光喝汤顶不了正餐**。水杯常放手边。没有过敏或医生忌口，不用因为喂奶把蛋奶蔬果全戒掉；素食、贫血或严格忌口时请医生看需不需要补充剂，别自己乱叠保健品（[NHS 哺乳饮食](https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-and-lifestyle/diet/)、[CDC 哺乳营养](https://www.cdc.gov/breastfeeding-special-circumstances/hcp/diet-micronutrients/maternal-diet.html)）。采购、做饭、端到手边和洗碗，交给家人。
+- **好好吃饭**：普通、多样的三餐就行——主食 + 肉蛋奶豆 + 蔬果，**光喝汤顶不了正餐**。水杯常放手边。没有过敏或医生忌口，不用因为喂奶戒掉蛋奶蔬果。咖啡、茶、可乐和巧克力里的咖啡因建议合计每天不超过 **200 mg**，也绝不用酒精“催乳”（[NHS 哺乳饮食](https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-and-lifestyle/diet/)、[CDC 哺乳营养](https://www.cdc.gov/breastfeeding-special-circumstances/hcp/diet-micronutrients/maternal-diet.html)）。素食、贫血或严格忌口时问医生补充剂。采购、做饭和洗碗交给家人。
 - **保护整段睡眠**：“宝宝睡你也睡”经常根本做不到。全家优先给妈妈拼出一段**彻底不用竖耳朵听娃**的睡眠时间；没人换班就尽早找社区、亲友或家政帮忙。
 - **留意情绪变化**：产后头阵子爱哭、担心、烦躁很常见。但如果低落、焦虑、自责、提不起劲持续加重，或者有人看娃也睡不着，早点找产科、全科或心理医生——**伴侣和其他照料者同样可能出现这些困扰。**
 
@@ -72,9 +74,8 @@ source_check_note: 核对了本章列明的 NHS 产后恢复、复查、心理�
 
 ### 需要时再查
 
-- [照料手册：第 2–6 周恢复期](../../../stages/家庭期（25-45岁）/育儿指导/quick-start.md#weeks-two-six)
+- [母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)
+- [新手父母心理调适](../../../stages/家庭期（25-45岁）/育儿指导/父母自身/产后调适/parental-wellbeing-01.md) · [产后抑郁识别与应对](../../../stages/家庭期（25-45岁）/育儿指导/父母自身/产后调适/postpartum-depression-01.md)
 - [NHS：产后身体变化与恢复](https://www.nhs.uk/pregnancy/labour-and-birth/your-body/)
 - [NHS：产后复查讨论什么](https://www.nhs.uk/baby/support-and-services/your-6-week-postnatal-check/)（具体日期和项目以本地团队为准）
-- [NHS：产后抑郁](https://www.nhs.uk/mental-health/conditions/postnatal-depression/)
-- [NHS：产后精神病](https://www.nhs.uk/mental-health/conditions/post-partum-psychosis/)
 - [CDC：产妇紧急警示信号](https://www.cdc.gov/hearher/maternal-warning-signs/index.html)

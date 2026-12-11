@@ -3,7 +3,7 @@ page_type: reading-chapter
 topic: 从日常护理走向亲子互动
 age_range: 宝宝第2–6周
 review_status: draft
-source_content: stages/家庭期（25-45岁）/育儿指导/quick-start.md
+source_content: references/early-parenthood-care.md
 source_checked_at: "2026-10-05"
 source_check_note: 核对了本章列明的 WHO、UNICEF、Harvard 与 NHS 关于回应式照料、来回互动及安全接触的资料；尚未完成专业复核。
 references:
@@ -67,7 +67,6 @@ references:
 
 ### 需要时再查
 
-- [照料手册：满月至三个月](../../../stages/家庭期（25-45岁）/育儿指导/quick-start.md#months-one-three)
 - [安全依恋](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/认知与心理/attachment-01.md) — 了解长期回应、多个照料者和安全基地
 - [联合注意](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/认知与心理/joint-attention-01.md) — 了解更大月龄后的共同关注
 - [WHO：Nurturing care for early childhood development](https://www.who.int/publications/i/item/9789241514064)

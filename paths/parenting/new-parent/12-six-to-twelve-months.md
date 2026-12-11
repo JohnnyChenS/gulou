@@ -66,4 +66,5 @@ source_check_note: 依据本章列明的公开资料和既有口部运动与进�
 - [NHS：婴儿食物过敏](https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/food-allergies/)
 - [NHS：Choking 与 gagging](https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/choking-and-gagging-on-food/)
 - [CDC：6 个月发展观察](https://www.cdc.gov/act-early/milestones/6-months.html)
-- [照料手册：接近满 6 个月](../../../stages/家庭期（25-45岁）/育儿指导/quick-start.md#next-stage)
+- [口部运动与进食](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/身体能力/oral-motor-01.md)
+- [母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)

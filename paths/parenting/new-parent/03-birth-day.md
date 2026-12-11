@@ -3,9 +3,9 @@ page_type: reading-chapter
 topic: 生产当天：在变化中沟通
 age_range: 入院至分娩当天
 review_status: draft
-source_content: stages/家庭期（25-45岁）/育儿指导/quick-start.md
+source_content: references/early-parenthood-care.md
 source_checked_at: inherited-2026-09-17
-source_check_note: 重编依据 quick-start.md 的 2026-09-17 资料记录；本章表述和编排尚未逐条核验，尚未完成专业复核。
+source_check_note: 依据 references/early-parenthood-care.md 汇集的 2026-09-17 公开资料整理；尚未完成专业复核。
 ---
 
 # 第三章：生产当天，在变化中沟通
@@ -15,7 +15,7 @@ source_check_note: 重编依据 quick-start.md 的 2026-09-17 资料记录；本
 这一天抓牢三个目标就够了：**把情况报清楚、听懂每次检查在看什么、随时让妈妈能开口说难受。**
 
 > [!CAUTION] 路上或入院前有急症，立刻求助
-> 出现大量出血、意识模糊或呼吸困难，立刻按[安全信号与求助入口](../../../stages/家庭期（25-45岁）/育儿指导/quick-start.md#safety)呼叫急救。感觉宝宝马上要生出来、来不及安全到院时，也直接叫急救。
+> 出现大量出血、意识模糊或呼吸困难，立刻按[母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)呼叫急救。感觉宝宝马上要生出来、来不及安全到院时，也直接叫急救。
 >
 > 正常去医院也按产科指引走，**妈妈绝不要自己开车。**
 
@@ -72,6 +72,6 @@ source_check_note: 重编依据 quick-start.md 的 2026-09-17 资料记录；本
 
 ### 需要时再查
 
-- [照料手册：生产当天](../../../stages/家庭期（25-45岁）/育儿指导/quick-start.md#birth-day)
+- [母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)
 - [NHS：产程说明](https://www.nhs.uk/pregnancy/labour-and-birth/the-stages-of-labour-and-birth/)
 - [NHS：陪产者支持](https://www.nhs.uk/best-start-in-life/pregnancy/preparing-for-labour-and-birth/tips-for-your-birthing-partner-or-partners/)

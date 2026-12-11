@@ -35,7 +35,7 @@ const TITLE_OVERRIDES = {
   'interests/system-architecture/authoring-guide.md': '作者规范',
   'interests/system-architecture/references/source-matrix.md': '第一批来源矩阵',
   'stages/家庭期（25-45岁）/育儿指导/_index.md': '育儿指导总览',
-  'stages/家庭期（25-45岁）/育儿指导/quick-start.md': '早期照料速查手册（急症/操作/交接）',
+  'stages/家庭期（25-45岁）/育儿指导/emergency-safety.md': '母婴急症求助卡',
   'stages/家庭期（25-45岁）/育儿指导/父母自身/_index.md': '父母支持总览',
   'roadmap.md': '项目路线图',
 };
@@ -277,6 +277,7 @@ function buildSidebarTree(allPagesByRel) {
   // 1. 新手父母 15 章主线
   const newParentBase = 'paths/parenting/new-parent/';
   const newParentItems = [
+    pageItem('stages/家庭期（25-45岁）/育儿指导/emergency-safety.md', '🚨 母婴急症求助卡'),
     pageItem(`${newParentBase}_index.md`, '总览与十五章地图'),
     ...folderItems(newParentBase, { exclude: [`${newParentBase}_index.md`] }),
   ].filter(Boolean);
@@ -300,11 +301,10 @@ function buildSidebarTree(allPagesByRel) {
   ].filter(Boolean);
 
   const parentingSection = {
-    text: '育儿分龄与照料手册',
+    text: '育儿分龄与专题查阅',
     collapsed: true,
     items: [
       pageItem(`${parentingBase}_index.md`, '育儿指导总览'),
-      pageItem(`${parentingBase}quick-start.md`, '早期照料速查手册'),
       pageItem(`${parentingBase}reading-materials.md`, '按年龄选书与共读'),
       pageItem(`${parentingBase}play-materials.md`, '按年龄选玩具与活动'),
       ageGroupNode('0-3岁', '0–3 岁（婴幼儿）', [

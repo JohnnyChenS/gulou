@@ -3,9 +3,9 @@ page_type: reading-chapter
 topic: 三至六个月：给主动探索留出安全空间
 age_range: 3至6个月
 review_status: draft
-source_content: stages/家庭期（25-45岁）/育儿指导/quick-start.md
+source_content: references/early-parenthood-care.md
 source_checked_at: 2026-10-05
-source_check_note: 依据本章列明的公开资料和现有 quick-start 重编；尚未完成逐条专业复核。
+source_check_note: 依据本章列明的公开资料整理；尚未完成逐条专业复核。
 ---
 
 # 第十一章：三至六个月，给主动探索留出安全空间
@@ -15,13 +15,15 @@ source_check_note: 依据本章列明的公开资料和现有 quick-start 重编
 大人的任务也要跟着升级：**把地面收拾安全、退后半步让他自己试，同时防住突然翻身带来的摔落风险。**
 
 > [!CAUTION] 出现急症先求助
-> 宝宝呼吸异常、叫不醒、抽搐、明显拒奶或精神突然变差，立刻就医或拨 **120**。未满 3 个月仍严守肛温 ≥ 38°C 立即就医红线。完整安全入口见[照料手册安全区](../../../stages/家庭期（25-45岁）/育儿指导/quick-start.md#safety)。
+> 宝宝呼吸异常、叫不醒、抽搐、明显拒奶或精神突然变差，立刻就医或拨 **120**。未满 3 个月仍严守肛温 ≥ 38°C 立即就医红线。完整安全入口见[母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)。
 
 ## 一、先改环境，再让他自由动起来
 
 - **把活动搬到平坦地面**：移走小零件、长绳、热饮和容易翻倒的家具。玩具选完整、塞不进整个嘴巴的安全款，大人就在旁边看着。
 - **顺着他自己试**：伸手够、转身、把玩具塞嘴里啃，都是正常的探索，别硬掰他的手脚摆姿势。
 - **绝不用枕头围着“练坐”**：翻身没有固定先后顺序。别拿枕头或软垫把宝宝围在中间，高处换尿布更要寸步不离。
+- **严防误吞纽扣电池和磁铁**：地面清干净硬币、纽扣电池、磁铁和脱落小零件。**疑似吞入纽扣电池或磁铁立刻急诊，绝不催吐，且 1 岁以内绝不能用大龄儿童的蜂蜜法**（[AAP 误吞异物](https://www.healthychildren.org/English/tips-tools/symptom-checker/IFrame/Pages/symptomviewer.aspx?symptom=Swallowed+Foreign+Object)）。
+- **出门安全**：推车遮阳别拿厚毯子罩严（易闷热）；乘车坐稳安全座椅，到目的地再放回平坦睡床。
 
 > [!WARNING] 一出现翻身苗头，立刻停用襁褓
 > 每次睡觉依然**仰卧**，放在清空杂物的独立小床里（无枕头、厚被、软玩具和加重睡袋）。一旦开始试着翻身，立刻停掉包住手臂的襁褓。清醒趴玩也绝不能直接改成趴睡。
@@ -30,7 +32,7 @@ source_check_note: 依据本章列明的公开资料和现有 quick-start 重编
 
 把布球或小玩具放在他侧前方够得着的地方，等他自己转身、伸手去抓。他发出声音，你就学着回应一句，再停两秒把空档留给他。
 
-玩累了、转头或烦躁就收手——今天够没够到球完全不重要，玩得安全开心就行。
+玩累了、转头或烦躁就收手——今天够没够到球完全不重要，玩得安全开心就行。**早产宝宝的发育观察请按儿科指导参考矫正月龄**（比如早生 8 周、满 4 个月时按 2 个月参考），但疫苗接种不自行顺延。
 
 ## 三、快满 6 个月：什么时候能开始加辅食？
 
@@ -59,4 +61,4 @@ source_check_note: 依据本章列明的公开资料和现有 quick-start 重编
 - [CDC：6 个月发展观察](https://www.cdc.gov/act-early/milestones/6-months.html)
 - [AAP：安全睡眠](https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx)
 - [AAP：开始辅食的准备信号](https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Starting-Solid-Foods.aspx?nfstatusdescripQuestions=nfstatusdescripQuestions)
-- [照料手册：3–6 个月](../../../stages/家庭期（25-45岁）/育儿指导/quick-start.md#months-three-six)
+- [母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)

@@ -18,8 +18,8 @@ hero:
       text: 新手父母：从第一章读起
       link: /paths/parenting/new-parent/01-before-birth
     - theme: alt
-      text: 急症与照料速查手册
-      link: /stages/family/parenting/quick-start
+      text: 母婴急症求助卡
+      link: /stages/family/parenting/emergency-safety
 
 features:
   - icon: 👶

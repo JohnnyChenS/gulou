@@ -3,9 +3,9 @@ page_type: reading-chapter
 topic: 出生后第一天：先稳定，再学习
 age_range: 出生后第一天
 review_status: draft
-source_content: stages/家庭期（25-45岁）/育儿指导/quick-start.md
+source_content: references/early-parenthood-care.md
 source_checked_at: inherited-2026-09-17
-source_check_note: 重编依据 quick-start.md 的 2026-09-17 资料记录；本章表述和编排尚未逐条核验，尚未完成专业复核。
+source_check_note: 依据 references/early-parenthood-care.md 汇集的 2026-09-17 公开资料整理；尚未完成专业复核。
 vaccination_checked_at: 2026-10-06
 vaccination_check_note: 新增接种段落核对2026年版国家免疫程序的乙肝和卡介苗条款；其他内容未在本轮重新核验。
 maternal_care_checked_at: 2026-10-07
@@ -22,7 +22,7 @@ maternal_care_check_note: 仅新增产后首日的排尿、首次下床、吃喝
 > - **宝宝**：呼吸费力、脸色发蓝灰、没反应或叫不醒。出生 24 小时内发黄，或发黄伴嗜睡、拒奶、没湿尿布，也立刻叫医护。
 > - **妈妈**：大量出血、晕厥、胸痛、呼吸困难。持续加重的剧烈头痛、视物异常、严重腹痛或发烧，也要马上评估。
 >
-> **别等“喂完这一顿”，也别当成“刚生完都这样”。** 院外按[安全信号与求助入口](../../../stages/家庭期（25-45岁）/育儿指导/quick-start.md#safety)求助；参考 [CDC 产妇紧急警示信号](https://www.cdc.gov/hearher/maternal-warning-signs/index.html)。
+> **别等“喂完这一顿”，也别当成“刚生完都这样”。** 院外按[母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)求助；参考 [CDC 产妇紧急警示信号](https://www.cdc.gov/hearher/maternal-warning-signs/index.html)。
 
 <a id="maternal-first-day"></a>
 
@@ -86,7 +86,7 @@ maternal_care_check_note: 仅新增产后首日的排尿、首次下床、吃喝
 
 宝宝稳定时，可以在医护看护下做肌肤接触、试着第一次喂奶。大人要保持清醒，宝宝口鼻始终露在外面。大人犯困、疼得厉害或刚用过镇静药，立刻换人接手，把宝宝仰卧放回小床。
 
-医院会完成并记录新生儿筛查和**维生素 K** 注射（预防新生儿出血，和出院后每天补的维生素 D 是两回事）。
+医院会完成并记录新生儿筛查和**维生素 K** 注射（预防新生儿出血，和出院后每天补的维生素 D 是两回事）。健康稳定的新生儿**出生 24 小时内不急着洗澡**，别强行搓掉皮肤上白白的胎脂（[WHO 照顾新生儿](https://www.who.int/tools/your-life-your-health/life-phase/newborns-and-children-under-5-years/caring-for-newborns)）。
 
 中国大陆常规出生接种包括**乙肝疫苗第一针**和**卡介苗**（预防婴幼儿严重结核病），依据 [2026 年版国家免疫程序](https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026080914181242596/index.shtml)：
 
@@ -98,7 +98,9 @@ maternal_care_check_note: 仅新增产后首日的排尿、首次下床、吃喝
 
 ### 2. 第一次喂奶与观察
 
-第一次喂奶别靠“吃没吃饱”瞎猜。亲喂请护士当场看**含接**和吞咽；瓶喂按医嘱和奶品说明来，别硬灌。如果乳头一直疼、宝宝老含不住，或者你拿不准吃进去多少，**立刻按铃请护士现场看**。
+初乳量少、偏黄，**完全不是“没奶”**。头几天母乳喂养很频繁，24 小时常见 **8–12 次或更多**（[NHS 母乳最初几天](https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/the-first-few-days/)）。如果宝宝一直睡不醒，直接问医护怎么唤醒、最长能隔几小时。
+
+亲喂请护士当场看**含接**和吞咽；瓶喂按医嘱和奶品说明来，别硬灌。如果乳头一直疼、宝宝老含不住，或者你拿不准吃进去多少，**立刻按铃请护士现场看**。
 
 <details>
 <summary>名词小贴士：什么是“含接”和“黄疸”？</summary>
@@ -122,8 +124,8 @@ maternal_care_check_note: 仅新增产后首日的排尿、首次下床、吃喝
 
 ### 需要时再查
 
+- [母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)
 - [出生疫苗与接种记录：也可了解后续五联和自费选择](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/日常护理/vaccination-guide-01.md)
-- [照料手册：出生后 0–24 小时](../../../stages/家庭期（25-45岁）/育儿指导/quick-start.md#first-day)
 - [AAP：安全睡眠](https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx)
 - [WHO：照顾新生儿](https://www.who.int/tools/your-life-your-health/life-phase/newborns-and-children-under-5-years/caring-for-newborns)
 
