@@ -2,62 +2,60 @@
 stage: "6-9"
 age_range: 6-9岁
 type: development-assessment
-description: 6-9 岁儿童发展观察框架
+description: 6-9 岁儿童发展观察框架：从学习、身体、情绪社交三个维度记录变化与识别就医红旗
 review_status: draft
+evidence_level: guideline-based
+references:
+  - CDC. Positive Parenting Tips: Middle Childhood (6–8 years). https://www.cdc.gov/child-development/positive-parenting-tips/middle-childhood-6-8-years.html
+  - CDC. Developmental Monitoring and Screening. https://www.cdc.gov/act-early/about/developmental-monitoring-and-screening.html
+  - HealthyChildren.org (AAP). When to Call Emergency Medical Services (EMS). https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-to-Call-Emergency-Medical-Services-EMS.aspx
+  - World Health Organization (WHO). Guidelines on physical activity and sedentary behaviour (5–17 years). https://www.who.int/publications/i/item/9789240015128
+  - 国家卫生健康委员会：《儿童青少年近视防控适宜技术指南（更新版）》（2021）
 ---
 
-# 6-9 岁发展观察框架
+# 6–9 岁发展观察框架：怎么记录、何时求助？
 
-## 如何使用
+孩子上小学后，家长很容易被作业和考试牵着走。这份框架不是考卷，而是一张**把模糊焦虑变成具体观察**的工具单。
 
-先选一个正在发生的场景，记录孩子在相似条件下做了什么、需要怎样的帮助、过一段时间是否有变化。观察清单是提问提示，不是打分表；年龄段不能用来给孩子贴标签，也不能替代学校或医疗评估。可以在家庭情况发生变化、问题持续或需要和老师沟通时重新记录，而不是按固定周期考试。
+带着具体记录和老师、医生沟通，比一句“我觉得他坐不住”有用得多。
 
-## 观察路线
+---
 
-### 先看学习是否有入口
+## 一、四个维度，按现状对照观察
 
-- 孩子能否说出任务的第一步，或在提醒后开始。
-- 卡住时能否指出“没听懂”“不会做”或“需要材料”，而不是只能说“我不会”。
-- 做完后能否回看一处错误；需要成人示范时，是否能再次尝试。
+不用定期考试。在学期过渡、状态变化，或准备见老师和医生前看一遍即可：
 
-配套：[学校学习习惯](认知与心理/school-learning-habits-01.md)、[从亲子阅读到独立阅读](认知与心理/independent-reading-01.md)。
+| 维度 | 可以观察的日常信号 | 对应深入阅读 |
+| --- | --- | --- |
+| **身体与精力** | 每晚大都能睡 9–12 小时、白天不嗜睡；看黑板不眯眼；每周有规律户外跑跳。 | [睡眠管理](身体能力/sleep-management-01.md) · [视力保护](身体能力/vision-protection-01.md) · [运动习惯](身体能力/sports-habits-01.md) |
+| **学习与脑力** | 能听懂两三步指令并开干；卡住会说哪道题不会；逐步独立读短书、讲清一件日常小事。 | [学校学习习惯](认知与心理/school-learning-habits-01.md) · [独立阅读](认知与心理/independent-reading-01.md) · [口头表达](认知与心理/oral-expression-01.md) |
+| **情绪与社交** | 有 1–2 个能玩到一起的朋友；吵架或输了游戏后，提醒下能慢慢缓过来；回家愿意聊学校的事。 | [友谊技能](认知与心理/friendship-skills-01.md) · [屏幕与游戏管理](认知与心理/screen-game-management-01.md) |
+| **自主与探索** | 对某类书、搭建、运动或手工有好奇；提醒下能收拾书包和常用物品。 | [创造性思维](认知与心理/creative-thinking-01.md) · [花钱和存钱](认知与心理/money-concepts-01.md) |
 
-### 再看身体和关系是否支持学习
+---
 
-- 睡眠不足、眼部不适、久坐或缺少活动是否让孩子白天难以参与。
-- 遇到同伴冲突后，孩子是否有可信任的成人和安全的替代活动。
-- 家庭安排是否给阅读、运动、游戏和休息留下空间。
-
-配套：[睡眠管理](身体能力/sleep-management-01.md)、[运动习惯培养](身体能力/sports-habits-01.md)、[友谊技能](认知与心理/friendship-skills-01.md)。
-
-### 最后看兴趣和表达
-
-- 孩子能否解释自己的想法，或用画、故事、搭建等方式表达。
-- 面对开放问题时，是否愿意提出一个可能答案并根据反馈修改。
-- 兴趣是否由孩子参与选择，而不是只有成人预设的课程。
-
-配套：[口头表达能力](认知与心理/oral-expression-01.md)、[创造性思维](认知与心理/creative-thinking-01.md)。
-
-## 一次观察记录模板
+## 二、见老师或医生前，3 分钟填好这张小卡
 
 ```text
-日期和场景：
-孩子要做的事：
-他先做了什么：
-卡点或需要的帮助：
-我做了什么：
-下一次只调整一件事：
-是否出现持续影响上学、睡眠、情绪或安全的困难：
+1. 观察时段与场景（写作业 / 课堂 / 操场 / 睡前）：
+2. 具体表现（写动作和频率，不写“懒/笨/多动”）：
+3. 持续了多久？家里和学校都这样吗？
+4. 试过什么调整，反应如何？
+5. 影响睡眠、吃饭、视力、上学或安全了吗？
 ```
 
-## 何时寻求帮助
+---
 
-孩子出现呼吸困难、嘴唇发蓝灰、意识或反应明显下降时，立即联系当地急救，不继续填写观察表。[AAP 儿童急救求助说明](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-to-Call-Emergency-Medical-Services-EMS.aspx)
+## 三、红旗清单：哪些信号不要硬等？
 
-困难持续影响上学、睡眠、饮食、情绪或同伴关系，或出现视力变化、反复疼痛等身体症状时，及时联系儿科、眼科或儿童心理专业人员；可以请老师补充学校中的观察，不必等多个场景都出现问题。对发展有担忧也可以直接提出，不用这份框架排除发育、学习或心理问题。[CDC：发展监测与发展筛查](https://www.cdc.gov/act-early/about/developmental-monitoring-and-screening.html)
+> [!CAUTION] 遇到即时危险，直接打 120 或去急诊
+> 孩子呼吸困难、嘴唇发紫、意识模糊、抽搐或严重外伤，立刻求助。明确说出伤己或轻生念头，也马上去急诊，别继续填表。
 
-## 主题入口
+> [!WARNING] 持续出现以下情况，尽快约儿科、眼科或发育行为/心理科评估
+> - **视力与睡眠**：经常眯眼歪头看远。每周打鼾超 3 晚或张口呼吸。长期入睡难、白天极度犯困。
+> - **学习与注意力**：在家里和学校**两个场景**都持续半年极度坐不住、频频漏行跳字，或拼读书写远落后同龄人。早排查 ADHD 或学习困难，比天天骂“不认真”管用得多。
+> - **情绪与校园安全**：突然抗拒上学、反复不明原因肚子痛或头痛。频繁带伤、物品丢失（排查校园欺凌），或持续低落暴躁。
+> - **能力倒退**：原本已经会的语言、书写或自理能力明显退步。
 
-- [视力保护](身体能力/vision-protection-01.md)
-- [屏幕与电子游戏管理](认知与心理/screen-game-management-01.md)
-- [花钱和存钱](认知与心理/money-concepts-01.md)
+> [!TIP] 观察表不能代替专业筛查
+> 心里不踏实，就直接带着记录去问医生或学校心理老师。问清没事全家安心；真需支持，也抢下了最好窗口期。
