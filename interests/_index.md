@@ -8,6 +8,6 @@
 | 从徒步走向更复杂的山地活动 | [登山](mountaineering/_index.md) | 先看现场训练、装备和安全条件，网页用于准备与回看 |
 | 理解系统为何这样设计、怎样验证 | [系统架构与 AI 工程](system-architecture/_index.md) | 面向有开发经验的工程师；沿日志、状态与恢复进入一条完整路线 |
 
-如果还不知道选哪一门，先读[探索自己](../paths/exploration/youth/_index.md)。家长为孩子选择活动时，可参考[孩子的兴趣尝试](../paths/learning/questions/interest-discovery.md)。
+如果还不知道选哪一门，先读[青春期本人指南](../stages/青春期（14-18岁）/_index.md)。家长为孩子选择活动时，可参考[孩子的兴趣尝试](../paths/learning/questions/interest-discovery.md)。
 
 每门课程的总目录负责安排顺序。先理解当前一篇，再沿下一篇继续；外部资料用于查证或深入，可以等需要时再打开。

@@ -85,4 +85,4 @@ related_prompts: [14-18-core-academic-pressure-01, 14-18-core-digital-life-01]
 
 ## 前后关系
 
-如果学业压力已经占满注意力，先读[升学压力与学业焦虑](academic-pressure-01.md)；如果网络和设备正在打断计划，读[数字设备与网络管理](digital-life-01.md)。孩子想自己从“我不知道喜欢什么”开始时，可进入[给自己找一条探索线索](../../../../../paths/exploration/youth/_index.md)。
+如果学业压力已经占满注意力，先读[升学压力与学业焦虑](academic-pressure-01.md)；如果网络和设备正在打断计划，读[数字设备与网络管理](digital-life-01.md)。孩子想自己从“我不知道喜欢什么”开始时，可进入[青春期本人指南](../../../../青春期（14-18岁）/_index.md)。

@@ -323,6 +323,7 @@ function buildSidebarTree(allPagesByRel) {
       ]),
       ageGroupNode('14-18岁', '14–18 岁（高中）', [
         ['认知与心理', '认知与心理'],
+        ['身体能力', '身体能力'],
       ]),
       {
         text: '父母与照料者支持',
@@ -334,21 +335,32 @@ function buildSidebarTree(allPagesByRel) {
     ].filter(Boolean),
   };
 
-  // 3. 自我探索与问题查阅
-  const youthBase = 'paths/exploration/youth/';
-  const questionsBase = 'paths/learning/questions/';
-  const explorationSection = {
-    text: '自我探索与问题查阅',
+  // 2. 青春期本人指南（14–18 岁，青少年自读视角）
+  const teenBase = 'stages/青春期（14-18岁）/';
+  const teenSelfSection = {
+    text: '青春期本人指南（14–18 岁）',
     collapsed: true,
     items: [
-      {
-        text: '青少年自我探索（四章）',
-        collapsed: true,
-        items: [
-          pageItem(`${youthBase}_index.md`, '探索总览'),
-          ...folderItems(youthBase, { exclude: [`${youthBase}_index.md`] }),
-        ].filter(Boolean),
-      },
+      pageItem(`${teenBase}_index.md`, '青少年自读总览'),
+      ...[
+        ['身份探索', '自我与兴趣探索（四章）'],
+        ['身体发育', '身体发育与精力'],
+        ['心理健康', '心理健康与情绪自救'],
+        ['人际关系', '同伴、恋爱与边界'],
+        ['学业发展', '学业压力与沟通'],
+      ].map(([dir, label]) => {
+        const sub = folderItems(`${teenBase}${dir}/`);
+        return sub.length ? { text: label, collapsed: true, items: sub } : null;
+      }),
+    ].filter(Boolean),
+  };
+
+  // 3. 问题查阅与语言路径
+  const questionsBase = 'paths/learning/questions/';
+  const explorationSection = {
+    text: '问题查阅与实用路径',
+    collapsed: true,
+    items: [
       {
         text: '从具体问题开始',
         collapsed: true,
@@ -454,7 +466,6 @@ function buildSidebarTree(allPagesByRel) {
     collapsed: true,
     items: [
       pageItem('stages/_index.md', '按当前处境开始'),
-      pageItem('stages/青春期（14-18岁）/_index.md', '青春期（14–18 岁）'),
       pageItem('stages/大学期（18-22岁）/_index.md', '大学期（18–22 岁）'),
       pageItem('stages/职场开始（22-28岁）/_index.md', '职场开始（22–28 岁）'),
       pageItem('stages/职场发展（28-40岁）/_index.md', '职场发展（28–40 岁）'),
@@ -486,6 +497,7 @@ function buildSidebarTree(allPagesByRel) {
       ].filter(Boolean),
     },
     parentingSection,
+    teenSelfSection,
     explorationSection,
     interestsSection,
     lifeStagesSection,
