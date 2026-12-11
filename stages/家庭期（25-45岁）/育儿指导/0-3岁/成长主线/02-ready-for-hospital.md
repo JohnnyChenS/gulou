@@ -18,7 +18,7 @@ source_check_note: 依据 references/early-parenthood-care.md 汇集的 2026-09-
 > - 没满 37 周就疑似破水或规律宫缩；
 > - 破水流出绿褐色液体，或带明显臭味。
 >
-> **别靠喝甜水、听家用胎心仪或睡一觉来“再观察看看”。** 危急症状直接看[母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)。
+> **别靠喝甜水、听家用胎心仪或睡一觉来“再观察看看”。** 危急症状直接看[母婴急症求助卡](../../emergency-safety.md#safety)。
 
 ## 一、三种常见信号，记清楚再打电话
 
@@ -68,6 +68,6 @@ source_check_note: 依据 references/early-parenthood-care.md 汇集的 2026-09-
 
 ### 需要时再查
 
-- [母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)
+- [母婴急症求助卡](../../emergency-safety.md#safety)
 - [NHS：临产信号](https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/)
 - [NHS：待产包清单](https://www.nhs.uk/start-for-life/pregnancy/preparing-for-labour-and-birth/hospital-bag-checklist/)

@@ -59,4 +59,4 @@ source_check_note: 汇总 CDC 产妇紧急警示信号、NHS 与 AAP 婴儿急�
 
 ---
 
-常规日常照料与系统阅读：[新手父母连续阅读（15 章）](../../../paths/parenting/new-parent/_index.md) · [0–3 岁分主题查阅](0-3岁/_index.md) · [参考文献索引](../../../references/early-parenthood-care.md)
+常规日常照料与系统阅读：[0–3 岁成长主线与专题查阅](0-3岁/_index.md) · [参考文献索引](../../../references/early-parenthood-care.md)

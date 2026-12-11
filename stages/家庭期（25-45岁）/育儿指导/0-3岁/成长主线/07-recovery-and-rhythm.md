@@ -20,7 +20,7 @@ source_check_note: 核对了本章列明的 NHS 产后恢复、复查、心理�
 > - 突然出现幻觉、妄想、严重混乱、异常兴奋且几乎不睡；
 > - 出现伤害自己或宝宝的念头：**立刻让可信任的人接手宝宝并求助，绝不让本人独处。**
 >
-> 中国大陆拨 **120**，院内按呼叫铃，完整清单见[母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)（[CDC 产妇警示信号](https://www.cdc.gov/hearher/maternal-warning-signs/index.html)）。
+> 中国大陆拨 **120**，院内按呼叫铃，完整清单见[母婴急症求助卡](../../emergency-safety.md#safety)（[CDC 产妇警示信号](https://www.cdc.gov/hearher/maternal-warning-signs/index.html)）。
 
 ## 一、把妈妈的状态写进每一次交班
 
@@ -74,8 +74,8 @@ source_check_note: 核对了本章列明的 NHS 产后恢复、复查、心理�
 
 ### 需要时再查
 
-- [母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)
-- [新手父母心理调适](../../../stages/家庭期（25-45岁）/育儿指导/父母自身/产后调适/parental-wellbeing-01.md) · [产后抑郁识别与应对](../../../stages/家庭期（25-45岁）/育儿指导/父母自身/产后调适/postpartum-depression-01.md)
+- [母婴急症求助卡](../../emergency-safety.md#safety)
+- [新手父母心理调适](../../父母自身/产后调适/parental-wellbeing-01.md) · [产后抑郁识别与应对](../../父母自身/产后调适/postpartum-depression-01.md)
 - [NHS：产后身体变化与恢复](https://www.nhs.uk/pregnancy/labour-and-birth/your-body/)
 - [NHS：产后复查讨论什么](https://www.nhs.uk/baby/support-and-services/your-6-week-postnatal-check/)（具体日期和项目以本地团队为准）
 - [CDC：产妇紧急警示信号](https://www.cdc.gov/hearher/maternal-warning-signs/index.html)

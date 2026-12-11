@@ -129,7 +129,7 @@ agent_use:
 
 ## 延伸探索
 
-- [新手父母主线](../../../../../paths/parenting/new-parent/_index.md) — 回到当前阅读章节
+- [0–3 岁成长主线](../../0-3岁/_index.md) — 回到当前阅读章节
 - [睡眠剥夺应对](sleep-deprivation-01.md) — 具体的轮班制方案
 - [产后抑郁识别](postpartum-depression-01.md) — 持续困扰和危机的求助分流
 - [身份认同维护](../自我照顾/identity-maintenance-01.md) — 除了“父母”，你还是谁

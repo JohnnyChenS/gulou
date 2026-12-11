@@ -131,7 +131,7 @@ agent_use:
 
 ## 延伸探索
 
-- [新手父母主线](../../../../../paths/parenting/new-parent/_index.md) — 回到当前阅读章节
+- [0–3 岁成长主线](../../0-3岁/_index.md) — 回到当前阅读章节
 - [新手父母心理调适](parental-wellbeing-01.md) — 产后情绪、身体急症和求助分流
 - [睡眠剥夺应对策略](sleep-deprivation-01.md) — 在疲劳中保护休息和照料安全
 - [夫妻关系产后调适](../关系维护/couple-adjustment-01.md) — 共同照料中的沟通与支持

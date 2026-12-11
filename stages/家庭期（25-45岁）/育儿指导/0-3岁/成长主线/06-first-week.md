@@ -15,7 +15,7 @@ source_check_note: 依据 references/early-parenthood-care.md 汇集的 2026-09-
 这一周的目标只有一个：**把一家人的照料跑成能交接的轮班。** 别指望每一轮都整齐，只要接班的人知道刚发生过什么，就不用半夜三点从头猜。
 
 > [!CAUTION] 遇到以下情况，立刻联系医生或去急诊
-> 先把[母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)存好，放在交班纸旁边。
+> 先把[母婴急症求助卡](../../emergency-safety.md#safety)存好，放在交班纸旁边。
 >
 > - **宝宝急症**：呼吸费力、叫不醒、没反应、抽搐；吐绿色或带血的奶，或肚子胀硬同时没精神。
 > - **宝宝发烧（3 个月以内）**：肛温 ≥ 38°C，立刻联系儿科或去急诊。不会量、量不准，或宝宝状态不对，也直接找医生。**别用耳温、额温或腋温自己换算，也别为了等一个准确数字拖延。**
@@ -108,7 +108,7 @@ source_check_note: 依据 references/early-parenthood-care.md 汇集的 2026-09-
 
 ### 需要时再查
 
-- [母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)
-- [哭闹快速排查](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/日常护理/crying-checklist-01.md)
-- [睡眠剥夺应对](../../../stages/家庭期（25-45岁）/育儿指导/父母自身/产后调适/sleep-deprivation-01.md)
-- [主线目录：产前至三岁](_index.md)
+- [母婴急症求助卡](../../emergency-safety.md#safety)
+- [哭闹快速排查](../日常护理/crying-checklist-01.md) · [肠胀气应对](../日常护理/colic-relief-01.md)
+- [睡眠剥夺应对](../../父母自身/产后调适/sleep-deprivation-01.md)
+- [0–3 岁总览与地图](../_index.md)

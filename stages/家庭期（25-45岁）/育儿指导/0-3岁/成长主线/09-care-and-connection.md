@@ -67,8 +67,8 @@ references:
 
 ### 需要时再查
 
-- [安全依恋](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/认知与心理/attachment-01.md) — 了解长期回应、多个照料者和安全基地
-- [联合注意](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/认知与心理/joint-attention-01.md) — 了解更大月龄后的共同关注
+- [安全依恋](../认知与心理/attachment-01.md) — 了解长期回应、多个照料者和安全基地
+- [联合注意](../认知与心理/joint-attention-01.md) — 了解更大月龄后的共同关注
 - [WHO：Nurturing care for early childhood development](https://www.who.int/publications/i/item/9789241514064)
 - [UNICEF：Playtime, anytime!](https://www.unicef.org/parenting/child-care/playtime-anytime)
 - [Harvard Center on the Developing Child：Serve and Return](https://developingchild.harvard.edu/key-concept/serve-and-return/)

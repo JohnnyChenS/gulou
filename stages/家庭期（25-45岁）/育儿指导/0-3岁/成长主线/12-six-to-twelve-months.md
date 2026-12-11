@@ -57,8 +57,8 @@ source_check_note: 依据本章列明的公开资料和既有口部运动与进�
 
 ### 需要时再查
 
-- [这个阶段可以共读什么：具体书目与读法](../../../stages/家庭期（25-45岁）/育儿指导/reading-materials.md#months-6-12)
-- [这个阶段怎样选玩具、居家游戏与户外活动](../../../stages/家庭期（25-45岁）/育儿指导/play-materials.md#months-6-12)
+- [这个阶段可以共读什么：具体书目与读法](../../reading-materials.md#months-6-12)
+- [这个阶段怎样选玩具、居家游戏与户外活动](../../play-materials.md#months-6-12)
 - [WHO：辅食添加](https://www.who.int/health-topics/complementary-feeding)
 - [WHO：婴幼儿喂养](https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding)
 - [AAP：开始辅食的准备信号与窒息风险](https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Starting-Solid-Foods.aspx?nfstatusdescripQuestions=nfstatusdescripQuestions)
@@ -66,5 +66,5 @@ source_check_note: 依据本章列明的公开资料和既有口部运动与进�
 - [NHS：婴儿食物过敏](https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/food-allergies/)
 - [NHS：Choking 与 gagging](https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/choking-and-gagging-on-food/)
 - [CDC：6 个月发展观察](https://www.cdc.gov/act-early/milestones/6-months.html)
-- [口部运动与进食](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/身体能力/oral-motor-01.md)
-- [母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)
+- [口部运动与进食](../身体能力/oral-motor-01.md) · [精细动作](../身体能力/fine-motor-01.md) · [客体持续与寻找](../认知与心理/object-permanence-01.md)
+- [母婴急症求助卡](../../emergency-safety.md#safety)

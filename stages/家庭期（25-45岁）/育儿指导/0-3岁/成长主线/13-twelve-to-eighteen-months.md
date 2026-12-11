@@ -43,9 +43,9 @@ source_check_note: 依据本章列明的公开资料和既有自主行动与边�
 
 ### 需要时再查
 
-- [这个阶段可以共读什么：具体书目与读法](../../../stages/家庭期（25-45岁）/育儿指导/reading-materials.md#months-12-18)
-- [这个阶段怎样选玩具、居家游戏与户外活动](../../../stages/家庭期（25-45岁）/育儿指导/play-materials.md#months-12-18)
+- [这个阶段可以共读什么：具体书目与读法](../../reading-materials.md#months-12-18)
+- [这个阶段怎样选玩具、居家游戏与户外活动](../../play-materials.md#months-12-18)
 - [CDC：1 岁里程碑](https://www.cdc.gov/act-early/milestones/1-year.html)
 - [CDC：15 个月里程碑](https://www.cdc.gov/act-early/milestones/15-months.html)
 - [WHO：婴幼儿喂养](https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding)
-- [原有 0–3 岁自主行动主题](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/认知与心理/autonomy-01.md)
+- [自主行动与边界](../认知与心理/autonomy-01.md) · [婴幼儿屏幕管理](../认知与心理/screen-time-01.md)

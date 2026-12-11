@@ -22,7 +22,7 @@ maternal_care_check_note: 仅新增产后首日的排尿、首次下床、吃喝
 > - **宝宝**：呼吸费力、脸色发蓝灰、没反应或叫不醒。出生 24 小时内发黄，或发黄伴嗜睡、拒奶、没湿尿布，也立刻叫医护。
 > - **妈妈**：大量出血、晕厥、胸痛、呼吸困难。持续加重的剧烈头痛、视物异常、严重腹痛或发烧，也要马上评估。
 >
-> **别等“喂完这一顿”，也别当成“刚生完都这样”。** 院外按[母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)求助；参考 [CDC 产妇紧急警示信号](https://www.cdc.gov/hearher/maternal-warning-signs/index.html)。
+> **别等“喂完这一顿”，也别当成“刚生完都这样”。** 院外按[母婴急症求助卡](../../emergency-safety.md#safety)求助；参考 [CDC 产妇紧急警示信号](https://www.cdc.gov/hearher/maternal-warning-signs/index.html)。
 
 <a id="maternal-first-day"></a>
 
@@ -124,8 +124,9 @@ maternal_care_check_note: 仅新增产后首日的排尿、首次下床、吃喝
 
 ### 需要时再查
 
-- [母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)
-- [出生疫苗与接种记录：也可了解后续五联和自费选择](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/日常护理/vaccination-guide-01.md)
+- [母婴急症求助卡](../../emergency-safety.md#safety)
+- [抱新生儿](../日常护理/holding-newborn-01.md) · [拍嗝](../日常护理/burping-guide-01.md) · [新生儿睡眠](../日常护理/newborn-sleep-01.md)
+- [出生疫苗与接种记录：也可了解后续五联和自费选择](../日常护理/vaccination-guide-01.md)
 - [AAP：安全睡眠](https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx)
 - [WHO：照顾新生儿](https://www.who.int/tools/your-life-your-health/life-phase/newborns-and-children-under-5-years/caring-for-newborns)
 

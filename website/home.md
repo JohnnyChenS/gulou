@@ -15,23 +15,23 @@ hero:
       text: 浏览全站目录
       link: /directory
     - theme: alt
-      text: 新手父母：从第一章读起
-      link: /paths/parenting/new-parent/01-before-birth
+      text: 0–3 岁：从第一章读起
+      link: /stages/family/parenting/0-3/guide/01-before-birth
     - theme: alt
       text: 母婴急症求助卡
       link: /stages/family/parenting/emergency-safety
 
 features:
   - icon: 👶
-    title: 新手父母连续阅读（产前–3岁）
-    details: 15 章循序渐进，覆盖产前准备、医院第一天、回家第一周到三岁前的日常照料与亲子互动。
-    link: /paths/parenting/new-parent/
-    linkText: 进入十五章主线
+    title: 0–3 岁：产前到三岁完整指南
+    details: 统一收拢 15 章成长主线与 25 篇日常护理、身体能力、认知心理专题，既能按月龄顺着读，也能按问题直接查。
+    link: /stages/family/parenting/0-3/
+    linkText: 进入 0–3 岁总览
   - icon: 🏡
-    title: 0–18 岁育儿分龄与父母支持
-    details: 按 0–3、3–6、6–9、9–12、12–14、14–18 岁与父母自身调适系统归类，随时按问题定位查阅。
+    title: 3–18 岁育儿分龄与父母支持
+    details: 覆盖 3–6、6–9、9–12、12–14、14–18 岁各阶段路线，以及父母自身的睡眠、情绪、压力与家庭关系支持。
     link: /stages/family/parenting/
-    linkText: 查看育儿分龄目录
+    linkText: 查看育儿指导总览
   - icon: 📚
     title: 自我探索与兴趣专题课程
     details: 包含青少年自我探索、母语与英语学习、登山入门到进阶，以及十阶段系统架构与 AI 工程路线。

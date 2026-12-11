@@ -15,7 +15,7 @@ source_check_note: 依据本章列明的公开资料整理；尚未完成逐条�
 大人的任务也要跟着升级：**把地面收拾安全、退后半步让他自己试，同时防住突然翻身带来的摔落风险。**
 
 > [!CAUTION] 出现急症先求助
-> 宝宝呼吸异常、叫不醒、抽搐、明显拒奶或精神突然变差，立刻就医或拨 **120**。未满 3 个月仍严守肛温 ≥ 38°C 立即就医红线。完整安全入口见[母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)。
+> 宝宝呼吸异常、叫不醒、抽搐、明显拒奶或精神突然变差，立刻就医或拨 **120**。未满 3 个月仍严守肛温 ≥ 38°C 立即就医红线。完整安全入口见[母婴急症求助卡](../../emergency-safety.md#safety)。
 
 ## 一、先改环境，再让他自由动起来
 
@@ -55,10 +55,11 @@ source_check_note: 依据本章列明的公开资料整理；尚未完成逐条�
 
 ### 需要时再查
 
-- [这个阶段可以共读什么：具体书目与读法](../../../stages/家庭期（25-45岁）/育儿指导/reading-materials.md#months-3-6)
-- [这个阶段怎样选玩具、居家游戏与户外活动](../../../stages/家庭期（25-45岁）/育儿指导/play-materials.md#months-3-6)
+- [这个阶段可以共读什么：具体书目与读法](../../reading-materials.md#months-3-6)
+- [这个阶段怎样选玩具、居家游戏与户外活动](../../play-materials.md#months-3-6)
+- [粗大动作](../身体能力/gross-motor-01.md) · [精细动作](../身体能力/fine-motor-01.md) · [因果探索](../认知与心理/cause-effect-01.md)
 - [CDC：4 个月发展观察](https://www.cdc.gov/act-early/milestones/4-months.html)
 - [CDC：6 个月发展观察](https://www.cdc.gov/act-early/milestones/6-months.html)
 - [AAP：安全睡眠](https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx)
 - [AAP：开始辅食的准备信号](https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Starting-Solid-Foods.aspx?nfstatusdescripQuestions=nfstatusdescripQuestions)
-- [母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)
+- [母婴急症求助卡](../../emergency-safety.md#safety)

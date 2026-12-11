@@ -21,7 +21,7 @@ stool_check_note: 本次仅按 NHS 瓶喂及母乳摄入观察资料修正排便
 > - 叫不醒、没反应或抽搐；
 > - 吐绿色或带血的奶（状态差或不便送医直接叫急救）。
 >
-> 中国大陆拨 **120**，完整入口见[母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)。**别等补齐记录再求助。**
+> 中国大陆拨 **120**，完整入口见[母婴急症求助卡](../../emergency-safety.md#safety)。**别等补齐记录再求助。**
 
 > [!WARNING] 遇到以下情况，立刻或尽快联系儿科
 > - **3 个月以内发烧**：肛温 ≥ **38°C**，哪怕看起来精神还行，也立刻联系儿科评估。不会量、量不准或觉得状态不对，直接找医生——别自行换算耳温/额温，也别先喂退烧药盖住症状（[AAP 发热指导](https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/Fever-and-Your-Baby.aspx)）。
@@ -79,7 +79,8 @@ stool_check_note: 本次仅按 NHS 瓶喂及母乳摄入观察资料修正排便
 
 ### 需要时再查
 
-- [母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)
-- [喂养实操](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/日常护理/feeding-guide-01.md) · [哭闹快速排查](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/日常护理/crying-checklist-01.md)
+- [母婴急症求助卡](../../emergency-safety.md#safety)
+- [喂养实操](../日常护理/feeding-guide-01.md) · [哭闹快速排查](../日常护理/crying-checklist-01.md) · [肠胀气应对](../日常护理/colic-relief-01.md)
+- [0–3 岁发展观察框架](../development-assessment.md)
 - [第六章：家庭交班卡模板](06-first-week.md#handover)
 - [NHS：婴幼儿需要紧急医疗帮助的信号](https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/)

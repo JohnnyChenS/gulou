@@ -43,14 +43,13 @@ source_check_note: 本章依据列明的公开资料，结合既有学习基础�
 
 三岁前的新手父母十五章到这里就全部走完了！接下来进入 3–6 岁阶段，重点会从日常照料慢慢转向户外活动、情绪调节、同伴游戏和阅读准备。
 
-接着读：[3–6 岁阅读路线](../../../stages/家庭期（25-45岁）/育儿指导/3-6岁/_index.md) →
+接着读：[3–6 岁阅读路线](../../3-6岁/_index.md) →
 
 ### 需要时再查
 
-- [这个阶段可以共读什么：具体书目与读法](../../../stages/家庭期（25-45岁）/育儿指导/reading-materials.md#years-2-3)
-- [这个阶段怎样选玩具、居家游戏与户外活动](../../../stages/家庭期（25-45岁）/育儿指导/play-materials.md#years-2-3)
+- [这个阶段可以共读什么：具体书目与读法](../../reading-materials.md#years-2-3)
+- [这个阶段怎样选玩具、居家游戏与户外活动](../../play-materials.md#years-2-3)
 - [CDC：30 个月里程碑](https://www.cdc.gov/act-early/milestones/30-months.html)
 - [CDC：3 岁里程碑](https://www.cdc.gov/act-early/milestones/3-years.html)
-- [原有 0–3 岁早期阅读主题](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/认知与心理/early-reading-01.md)
-- [原有 0–3 岁学习基础主题](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/认知与心理/learning-foundations-01.md)
-- [3–6 岁线性阅读路线](../../../stages/家庭期（25-45岁）/育儿指导/3-6岁/_index.md)
+- [早期阅读探索](../认知与心理/early-reading-01.md) · [学习与探索的地基](../认知与心理/learning-foundations-01.md) · [共情与亲社会行为萌芽](../认知与心理/empathy-01.md)
+- [3–6 岁学龄前路线](../../3-6岁/_index.md)

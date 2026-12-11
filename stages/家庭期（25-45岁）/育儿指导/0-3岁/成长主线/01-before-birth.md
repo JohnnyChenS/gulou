@@ -15,7 +15,7 @@ source_check_note: 依据 references/early-parenthood-care.md 汇集的 2026-09-
 东西没买齐随时能补，真正决定回家后乱不乱的，是提前定好三件事：**出状况找谁、家里哪三个角落给宝宝用、每件事到底谁负责到底。**
 
 > [!CAUTION] 先存好紧急求助入口
-> 把[母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)存到手机桌面。
+> 把[母婴急症求助卡](../../emergency-safety.md#safety)存到手机桌面。
 >
 > 遇到明显呼吸困难、叫不醒、抽搐、大量出血，或大人感觉撑不住、快保不住母婴安全时，**直接求助，别先翻资料。**
 
@@ -96,6 +96,6 @@ source_check_note: 依据 references/early-parenthood-care.md 汇集的 2026-09-
 
 ### 需要时再查
 
-- [母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)
-- [产前准备与迎接新生儿](../../../stages/家庭期（25-45岁）/育儿指导/父母自身/产前准备/prenatal-preparation-01.md)
+- [母婴急症求助卡](../../emergency-safety.md#safety)
+- [产前准备与迎接新生儿](../../父母自身/产前准备/prenatal-preparation-01.md)
 - [NHS：分娩镇痛选择](https://www.nhs.uk/pregnancy/labour-and-birth/pain-relief-in-labour/)

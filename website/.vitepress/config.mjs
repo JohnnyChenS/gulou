@@ -60,8 +60,8 @@ export default defineConfig({
 
     nav: [
       { text: '全站目录', link: '/directory' },
-      { text: '新手父母', link: '/paths/parenting/new-parent/' },
-      { text: '育儿分龄', link: '/stages/family/parenting/' },
+      { text: '0–3 岁育儿', link: '/stages/family/parenting/0-3/' },
+      { text: '育儿指导', link: '/stages/family/parenting/' },
       { text: '兴趣课程', link: '/interests/' },
       { text: '人生阶段', link: '/stages/' },
       { text: '资料来源', link: '/references/' },

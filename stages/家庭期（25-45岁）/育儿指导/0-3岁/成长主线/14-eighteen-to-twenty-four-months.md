@@ -46,9 +46,8 @@ source_check_note: 本章依据列明的公开资料，结合既有自主行动�
 
 ### 需要时再查
 
-- [这个阶段可以共读什么：具体书目与读法](../../../stages/家庭期（25-45岁）/育儿指导/reading-materials.md#months-18-24)
-- [这个阶段怎样选玩具、居家游戏与户外活动](../../../stages/家庭期（25-45岁）/育儿指导/play-materials.md#months-18-24)
+- [这个阶段可以共读什么：具体书目与读法](../../reading-materials.md#months-18-24)
+- [这个阶段怎样选玩具、居家游戏与户外活动](../../play-materials.md#months-18-24)
 - [CDC：18 个月里程碑](https://www.cdc.gov/act-early/milestones/18-months.html)
 - [CDC：2 岁里程碑](https://www.cdc.gov/act-early/milestones/2-years.html)
-- [原有 0–3 岁自主行动主题](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/认知与心理/autonomy-01.md)
-- [原有 0–3 岁象征性游戏主题](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/认知与心理/symbolic-thinking-01.md)
+- [自主行动与边界](../认知与心理/autonomy-01.md) · [自我与自主意识萌芽](../认知与心理/self-awareness-01.md) · [假装、替代与生活游戏](../认知与心理/symbolic-thinking-01.md) · [婴幼儿屏幕管理](../认知与心理/screen-time-01.md)

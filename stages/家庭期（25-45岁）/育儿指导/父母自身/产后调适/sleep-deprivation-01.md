@@ -120,7 +120,7 @@ agent_use:
 
 ## 延伸探索
 
-- [新手父母主线](../../../../../paths/parenting/new-parent/_index.md) — 回到当前阅读章节
+- [0–3 岁成长主线](../../0-3岁/_index.md) — 回到当前阅读章节
 - [新手父母心理调适](parental-wellbeing-01.md) — 产后情绪和身体警示的整体框架
 - [产后抑郁识别与应对](postpartum-depression-01.md) — 持续心理症状和危机求助
 - [新生儿睡眠](../../0-3岁/日常护理/newborn-sleep-01.md) — 安全睡眠与常见睡眠疑问

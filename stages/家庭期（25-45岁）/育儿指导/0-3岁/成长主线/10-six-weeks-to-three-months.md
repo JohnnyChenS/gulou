@@ -18,7 +18,7 @@ source_check_note: 核对 AAP 婴儿发热与急救求助说明，并按2026年�
 > - **立刻急救**：呼吸费力、嘴唇或舌头发蓝灰、叫不醒、没反应或抽搐（[AAP 儿童急救说明](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-to-Call-Emergency-Medical-Services-EMS.aspx)）。
 > - **3 个月以内发烧**：肛温 ≥ **38°C**，即使看起来精神还行，也立刻联系儿科。拿不准体温或宝宝状态不对，直接找医生，别干等量出一个数字（[AAP 婴儿发热指导](https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/Fever-and-Your-Baby.aspx)）。
 >
-> 完整清单见[母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)。早产、住过院或特殊喂养宝宝按主管医生方案走。
+> 完整清单见[母婴急症求助卡](../../emergency-safety.md#safety)。早产、住过院或特殊喂养宝宝按主管医生方案走。
 
 ## 一、抓住清醒舒服的几分钟，聊上两句
 
@@ -57,9 +57,10 @@ source_check_note: 核对 AAP 婴儿发热与急救求助说明，并按2026年�
 
 ### 需要时再查
 
-- [这个阶段可以共读什么：具体书目与读法](../../../stages/家庭期（25-45岁）/育儿指导/reading-materials.md#months-0-3)
-- [这个阶段怎样选玩具、居家游戏与户外活动](../../../stages/家庭期（25-45岁）/育儿指导/play-materials.md#months-0-3)
-- [接种方案比较：五联、单独 Hib 和其他自费疫苗](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/日常护理/vaccination-guide-01.md)
+- [这个阶段可以共读什么：具体书目与读法](../../reading-materials.md#months-0-3)
+- [这个阶段怎样选玩具、居家游戏与户外活动](../../play-materials.md#months-0-3)
+- [接种方案比较：五联、单独 Hib 和其他自费疫苗](../日常护理/vaccination-guide-01.md)
+- [粗大动作](../身体能力/gross-motor-01.md) · [感觉体验与日常适应](../身体能力/sensory-integration-01.md) · [0–3 岁发展观察框架](../development-assessment.md)
 - [CDC：2 个月发展观察](https://www.cdc.gov/act-early/milestones/2-months.html)
 - [AAP：仰卧睡与清醒趴玩](https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Back-to-Sleep-Tummy-to-Play.aspx)
-- [母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)
+- [母婴急症求助卡](../../emergency-safety.md#safety)

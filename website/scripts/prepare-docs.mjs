@@ -247,8 +247,6 @@ function buildSidebarTree(allPagesByRel) {
     const items = [];
     const idx = pageItem(`${base}_index.md`, '本阶段总览');
     if (idx) items.push(idx);
-    const dev = pageItem(`${base}development-assessment.md`, '发展观察框架');
-    if (dev) items.push(dev);
 
     for (const [subDir, subLabel] of subfolders) {
       const subItems = folderItems(`${base}${subDir}/`);
@@ -260,6 +258,9 @@ function buildSidebarTree(allPagesByRel) {
         });
       }
     }
+
+    const dev = pageItem(`${base}development-assessment.md`, '发展观察框架');
+    if (dev) items.push(dev);
 
     // Include any leftover direct files in this age folder
     const rest = folderItems(base, {
@@ -274,15 +275,7 @@ function buildSidebarTree(allPagesByRel) {
     };
   }
 
-  // 1. 新手父母 15 章主线
-  const newParentBase = 'paths/parenting/new-parent/';
-  const newParentItems = [
-    pageItem('stages/家庭期（25-45岁）/育儿指导/emergency-safety.md', '🚨 母婴急症求助卡'),
-    pageItem(`${newParentBase}_index.md`, '总览与十五章地图'),
-    ...folderItems(newParentBase, { exclude: [`${newParentBase}_index.md`] }),
-  ].filter(Boolean);
-
-  // 2. 育儿分龄与照料手册
+  // 1. 育儿指导（0–18 岁，含 0–3 岁产前至三岁成长主线与全部分龄专题）
   const parentingBase = 'stages/家庭期（25-45岁）/育儿指导/';
   const parentSupportBase = `${parentingBase}父母自身/`;
   const parentSupportItems = [
@@ -301,13 +294,13 @@ function buildSidebarTree(allPagesByRel) {
   ].filter(Boolean);
 
   const parentingSection = {
-    text: '育儿分龄与专题查阅',
-    collapsed: true,
+    text: '育儿指导（0–18 岁）',
+    collapsed: false,
     items: [
+      pageItem(`${parentingBase}emergency-safety.md`, '🚨 母婴急症求助卡'),
       pageItem(`${parentingBase}_index.md`, '育儿指导总览'),
-      pageItem(`${parentingBase}reading-materials.md`, '按年龄选书与共读'),
-      pageItem(`${parentingBase}play-materials.md`, '按年龄选玩具与活动'),
-      ageGroupNode('0-3岁', '0–3 岁（婴幼儿）', [
+      ageGroupNode('0-3岁', '0–3 岁（产前–三岁）', [
+        ['成长主线', '成长主线（15 章）'],
         ['日常护理', '日常护理'],
         ['认知与心理', '认知与心理'],
         ['身体能力', '身体能力'],
@@ -336,6 +329,8 @@ function buildSidebarTree(allPagesByRel) {
         collapsed: true,
         items: parentSupportItems,
       },
+      pageItem(`${parentingBase}reading-materials.md`, '按年龄选书与共读'),
+      pageItem(`${parentingBase}play-materials.md`, '按年龄选玩具与活动'),
     ].filter(Boolean),
   };
 
@@ -489,11 +484,6 @@ function buildSidebarTree(allPagesByRel) {
         { text: '全站目录总览', link: '/directory' },
         pageItem('paths/_index.md', '按处境选起点'),
       ].filter(Boolean),
-    },
-    {
-      text: '新手父母主线（产前–3岁）',
-      collapsed: true,
-      items: newParentItems,
     },
     parentingSection,
     explorationSection,

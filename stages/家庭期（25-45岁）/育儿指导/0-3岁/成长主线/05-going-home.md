@@ -19,7 +19,7 @@ vaccination_check_note: 新增接种交接与满月预约说明核对2026年版�
 > [!WARNING] 这些情况按医院个体方案走
 > 宝宝如果早产、出生体重偏轻、黄疸需要复查、有特殊喂养要求，或住过新生儿科，请严格按出院医嘱执行，别套用通用流程。
 >
-> 离院前再确认一遍[母婴急症求助卡](../../../stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)已存好。
+> 离院前再确认一遍[母婴急症求助卡](../../emergency-safety.md#safety)已存好。
 
 ## 一、出院清单分两份：妈妈和宝宝都要核对
 
@@ -87,8 +87,8 @@ vaccination_check_note: 新增接种交接与满月预约说明核对2026年版�
 
 ### 需要时再查
 
-- [接种本、五联少几针与其他自费疫苗](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/日常护理/vaccination-guide-01.md)
-- [喂养实操](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/日常护理/feeding-guide-01.md) · [换尿不湿](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/日常护理/diaper-changing-01.md) · [洗澡与脐带护理](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/日常护理/bathing-care-01.md) · [新生儿睡眠](../../../stages/家庭期（25-45岁）/育儿指导/0-3岁/日常护理/newborn-sleep-01.md)
+- [接种本、五联少几针与其他自费疫苗](../日常护理/vaccination-guide-01.md)
+- [喂养实操](../日常护理/feeding-guide-01.md) · [抱新生儿](../日常护理/holding-newborn-01.md) · [拍嗝](../日常护理/burping-guide-01.md) · [换尿不湿](../日常护理/diaper-changing-01.md) · [洗澡与脐带护理](../日常护理/bathing-care-01.md) · [新生儿睡眠](../日常护理/newborn-sleep-01.md)
 - [NHS：换尿布](https://www.nhs.uk/baby/caring-for-a-newborn/how-to-change-your-babys-nappy/)
 - [NHS：给宝宝洗澡](https://www.nhs.uk/best-start-in-life/baby/baby-basics/caring-for-your-baby/bathing-your-baby/)
 - [CDC：配方奶冲调与保存](https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html)

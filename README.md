@@ -60,7 +60,7 @@
 
 ### 从阅读过程进入
 
-[新手父母十五章主线](paths/parenting/new-parent/_index.md)覆盖产前至三岁；之后从[育儿阶段入口](stages/家庭期（25-45岁）/育儿指导/_index.md)选择当前年龄。每个年龄只维护一个目录。[父母支持](stages/家庭期（25-45岁）/育儿指导/父母自身/_index.md)与儿童阶段并行。青少年本人可以直接读[四章自我探索](paths/exploration/youth/_index.md)。
+[0–3 岁育儿目录](stages/家庭期（25-45岁）/育儿指导/0-3岁/_index.md)统一收拢了产前至三岁的十五章成长主线与 25 篇护理/发育专题；其他年龄段从[育儿指导总览](stages/家庭期（25-45岁）/育儿指导/_index.md)进入，每个年龄只维护一个目录。[父母支持](stages/家庭期（25-45岁）/育儿指导/父母自身/_index.md)与儿童阶段并行。青少年本人可以直接读[四章自我探索](paths/exploration/youth/_index.md)。
 
 育儿专题覆盖日常照料、身体、认知、关系与父母支持，按问题从阶段目录查阅。存在正文不代表已经取得专业审核；兴趣课程按实践和条件推进，不承诺统一完成时间。
 
@@ -115,7 +115,7 @@ python scripts/gen-reference.py  # 生成 references/reference-list.md
 
 连续路线通过 frontmatter 的 `chapters` 显式列出章节。目录、当前位置和上下篇来自这份编排，正文中的来源与延伸链接不计入进度。并列入口使用 `route_group_mode: alternatives`，明确递进的阶段课程使用 `sequence`。
 
-新手父母从[主线目录](paths/parenting/new-parent/_index.md)进入；需要即时操作时使用[照料手册](stages/家庭期（25-45岁）/育儿指导/quick-start.md)。重复入口或正文可以合并删除，更新当前站内引用即可，不维护历史兼容壳页。
+新手父母从[0–3 岁目录](stages/家庭期（25-45岁）/育儿指导/0-3岁/_index.md)进入，内置十五章时间线与全部专题查阅；遇到紧急情况直接看[母婴急症求助卡](stages/家庭期（25-45岁）/育儿指导/emergency-safety.md#safety)。重复入口或正文可以合并删除，更新当前站内引用即可，不维护历史兼容壳页。
 
 正文应先明确读者处境和要解释的问题，首次出现的必要概念在当地讲清楚，并交代前后章节的联系。护理指南可以写步骤，概念文章可以用贯穿的例子；共同要求见[新手父母阅读约定](docs/reading/new-parent-reading-contract.md)及[贡献指南](CONTRIBUTING.md)。
 

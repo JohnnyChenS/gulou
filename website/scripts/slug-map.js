@@ -20,6 +20,7 @@ const SLUG_MAP = {
   '父母自身': 'parents',
 
   // 主题目录
+  '成长主线': 'guide',
   '日常护理': 'daily-care',
   '认知与心理': 'cognitive',
   '身体能力': 'physical',
