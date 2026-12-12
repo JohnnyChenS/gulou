@@ -355,12 +355,24 @@ function buildSidebarTree(allPagesByRel) {
     ].filter(Boolean),
   };
 
-  // 3. 问题查阅与语言路径
+  // 3. 成长特质、问题查阅与语言路径
   const questionsBase = 'paths/learning/questions/';
+  const profilesBase = 'paths/learning/profiles/';
   const explorationSection = {
-    text: '问题查阅与实用路径',
+    text: '成长特质与问题查阅',
     collapsed: true,
     items: [
+      {
+        text: '看见每个孩子的不同（个体特质）',
+        collapsed: true,
+        items: [
+          pageItem(`${profilesBase}_index.md`, '个体特质与学习画像总览'),
+          pageItem(`${profilesBase}entry-modes-and-strengths.md`),
+          pageItem(`${profilesBase}temperament-and-energy.md`),
+          pageItem(`${profilesBase}motivation-drivers.md`),
+          pageItem(`${profilesBase}asynchronous-development.md`),
+        ].filter(Boolean),
+      },
       {
         text: '从具体问题开始',
         collapsed: true,
