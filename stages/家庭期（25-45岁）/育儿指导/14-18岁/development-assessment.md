@@ -16,9 +16,9 @@ review_status: draft
 
 | 观察主线 | 重点留意什么 | 配套专题 |
 | --- | --- | --- |
-| 1. 关系与安全先行 | 身边有没有能说真话的可信任成人？吵架后能暂停修复吗？安全与法律底线清楚吗？ | [亲子沟通](认知与心理/parent-teen-communication-01.md) · [叛逆与冲突](认知与心理/adolescent-rebellion-01.md) |
-| 2. 身心与数字生活 | 睡眠精力、情绪胃口或社交是否持续滑坡？手机有没有挤垮作息，或带来隐私与消费风险？ | [心理健康识别](认知与心理/adolescent-mental-health-01.md) · [睡眠与精力](身体能力/energy-sleep-exercise-01.md) · [数字生活](认知与心理/digital-life-01.md) |
-| 3. 学业与未来方向 | 能否说出目标、卡点和求助对象？学业卡在基础、方法还是耗竭？兴趣允许试错调整吗？ | [自主学习与兴趣](认知与心理/autonomous-learning-and-interest-01.md) · [升学压力](认知与心理/academic-pressure-01.md) |
+| 1. 关系与安全先行 | 身边有没有能说真话的可信任成人？吵架后能暂停修复吗？恋爱、安全与法律底线清楚吗？ | [亲子沟通](认知与心理/parent-teen-communication-01.md) · [叛逆与冲突](认知与心理/adolescent-rebellion-01.md) · [高中生恋爱](认知与心理/teen-dating-parent-guide-01.md) · [成年过渡准备](认知与心理/transition-to-adulthood-01.md) |
+| 2. 身心与数字生活 | 睡眠精力、情绪胃口或社交是否持续滑坡？手机与 AI 有没有挤垮作息或造成依赖？ | [心理健康识别](认知与心理/adolescent-mental-health-01.md) · [睡眠与精力](身体能力/energy-sleep-exercise-01.md) · [数字生活](认知与心理/digital-life-01.md) · [AI 时代学习与防依赖](认知与心理/learning-with-ai-01.md) |
+| 3. 学业与未来方向 | 能否说出目标、卡点和求助对象？选科、专业调研与兴趣试错有没有充分信息支撑？ | [自主学习与兴趣](认知与心理/autonomous-learning-and-interest-01.md) · [升学压力](认知与心理/academic-pressure-01.md) · [选科与专业调研](认知与心理/subject-selection-and-pathways-01.md) |
 
 ## 1 分钟家庭观察记录模板
 
