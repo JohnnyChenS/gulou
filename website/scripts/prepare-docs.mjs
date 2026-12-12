@@ -22,18 +22,6 @@ const CONTENT_DIRS = ['stages', 'paths', 'interests', 'references'];
 const SKIP = new Set(['.git', '.claude', '.sisyphus', 'node_modules', 'CLAUDE.md', 'CONTRIBUTING.md', '.DS_Store']);
 
 const TITLE_OVERRIDES = {
-  'interests/system-architecture/00-architecture-method/_index.md': '00 架构方法与基线诊断',
-  'interests/system-architecture/01-computer-systems/_index.md': '01 计算机系统',
-  'interests/system-architecture/02-network/_index.md': '02 网络',
-  'interests/system-architecture/03-distributed-systems/_index.md': '03 分布式系统',
-  'interests/system-architecture/04-data-systems/_index.md': '04 数据系统',
-  'interests/system-architecture/05-data-architecture/_index.md': '05 数据架构',
-  'interests/system-architecture/06-cloud-native-sre/_index.md': '06 云原生与 SRE',
-  'interests/system-architecture/07-ml-systems/_index.md': '07 机器学习系统',
-  'interests/system-architecture/08-recommendation-systems/_index.md': '08 推荐系统',
-  'interests/system-architecture/09-ai-engineering/_index.md': '09 AI 工程',
-  'interests/system-architecture/authoring-guide.md': '作者规范',
-  'interests/system-architecture/references/source-matrix.md': '第一批来源矩阵',
   'stages/家庭期（25-45岁）/育儿指导/_index.md': '育儿指导总览',
   'stages/家庭期（25-45岁）/育儿指导/emergency-safety.md': '母婴急症求助卡',
   'stages/家庭期（25-45岁）/育儿指导/父母自身/_index.md': '父母支持总览',
@@ -387,47 +375,49 @@ function buildSidebarTree(allPagesByRel) {
     ].filter(Boolean),
   };
 
-  // 4. 兴趣与专题课程
-  const sysArchBase = 'interests/system-architecture/';
-  const sysArchStages = [
-    '00-architecture-method',
-    '01-computer-systems',
-    '02-network',
-    '03-distributed-systems',
-    '04-data-systems',
-    '05-data-architecture',
-    '06-cloud-native-sre',
-    '07-ml-systems',
-    '08-recommendation-systems',
-    '09-ai-engineering',
-  ].map(dir => {
-    const subItems = folderItems(`${sysArchBase}${dir}/`);
-    if (subItems.length === 1) return subItems[0];
-    if (subItems.length > 1) {
-      const idx = subItems[0];
-      return {
-        text: idx.text,
-        link: idx.link,
-        collapsed: true,
-        items: subItems.slice(1),
-      };
-    }
-    return null;
+  // 4. 差异化探索与英语视野
+  const youthDomains = [
+    ['math-coding-and-ai', '数理直觉、编程与 AI 创造'],
+    ['making-and-engineering', '动手制造、工程与设计思维'],
+    ['expression-and-humanities', '表达、写作与人文观察'],
+    ['science-and-nature', '自然科学与博物探究'],
+    ['art-music-and-design', '视觉艺术、音乐与审美创作'],
+    ['sports-and-outdoors', '运动体能、竞技与户外探索'],
+    ['business-and-society', '财商实践、小微项目与社会参与'],
+  ].map(([slug, label]) => {
+    const base = `interests/${slug}/`;
+    const items = [
+      pageItem(`${base}_index.md`, '领域地图与火苗识别'),
+      pageItem(`${base}starter-6-9.md`),
+      pageItem(`${base}explorer-9-12.md`),
+      pageItem(`${base}builder-12-18.md`),
+    ].filter(Boolean);
+    return items.length ? { text: label, collapsed: true, items } : null;
   }).filter(Boolean);
 
-  const capstoneItems = folderItems(`${sysArchBase}capstone/`);
   const interestsSection = {
-    text: '兴趣与专题课程',
+    text: '差异化探索与英语视野',
     collapsed: true,
     items: [
-      pageItem('interests/_index.md', '兴趣课程总览'),
+      pageItem('interests/_index.md', '差异化探索总览'),
+      ...youthDomains,
       {
-        text: '语言发展与英语学习',
+        text: '语言发展与英语全球视野',
         collapsed: true,
         items: [
-          pageItem('interests/language/_index.md', '语言学习总览'),
+          pageItem('interests/language/_index.md', '语言与英语视野总览'),
           {
-            text: '母语发展',
+            text: '英语与全球视野（0 岁–成年）',
+            collapsed: true,
+            items: [
+              pageItem('interests/language/英语学习/beginner.md'),
+              pageItem('interests/language/英语学习/intermediate.md'),
+              pageItem('interests/language/英语学习/advanced.md'),
+              pageItem('interests/language/英语学习/adult-vision.md'),
+            ].filter(Boolean),
+          },
+          {
+            text: '儿童母语发展',
             collapsed: true,
             items: [
               pageItem('interests/language/母语发展/0-3岁.md'),
@@ -435,38 +425,6 @@ function buildSidebarTree(allPagesByRel) {
               pageItem('interests/language/母语发展/学龄期（6-12岁）.md'),
             ].filter(Boolean),
           },
-          {
-            text: '英语学习',
-            collapsed: true,
-            items: [
-              pageItem('interests/language/英语学习/beginner.md'),
-              pageItem('interests/language/英语学习/intermediate.md'),
-              pageItem('interests/language/英语学习/advanced.md'),
-            ].filter(Boolean),
-          },
-        ].filter(Boolean),
-      },
-      {
-        text: '系统架构与 AI 工程',
-        collapsed: true,
-        items: [
-          pageItem(`${sysArchBase}_index.md`, '路线总览与依赖图'),
-          ...sysArchStages,
-          capstoneItems.length > 0
-            ? { text: '综合项目与验证', collapsed: true, items: capstoneItems }
-            : null,
-          pageItem(`${sysArchBase}authoring-guide.md`),
-          pageItem(`${sysArchBase}references/source-matrix.md`),
-        ].filter(Boolean),
-      },
-      {
-        text: '登山',
-        collapsed: true,
-        items: [
-          pageItem('interests/mountaineering/_index.md', '登山总览'),
-          pageItem('interests/mountaineering/beginner.md'),
-          pageItem('interests/mountaineering/intermediate.md'),
-          pageItem('interests/mountaineering/advanced.md'),
         ].filter(Boolean),
       },
     ].filter(Boolean),
