@@ -25,9 +25,9 @@ references:
 
 | 维度 | 可以观察的日常信号 | 对应深入阅读 |
 | --- | --- | --- |
-| **身体与发育** | 每晚尽量睡 9–10 小时、周末偏差不大；半年查一次视力；站姿双肩对称、每周有汗运动；开始了解青春期变化。 | [睡眠管理](身体能力/sleep-management-01.md) · [视力保护](身体能力/vision-protection-01.md) · [运动习惯](身体能力/sports-habits-01.md) · [青春期启动准备](认知与心理/puberty-readiness-01.md) |
-| **学习与思维** | 能把大作业拆成步骤，考完能找出具体错因；看信息愿意追问出处，不只背标准答案。 | [自我调节学习](认知与心理/self-regulated-learning-01.md) · [历史与多元视角](认知与心理/historical-worldview-01.md) · [创新思维](认知与心理/innovative-thinking-01.md) |
-| **同伴与心理** | 同伴摩擦能修复、没被长期孤立；愿意和一位信任的成人聊心事；手机使用有全家遵守的约定。 | [同伴关系](认知与心理/peer-relationships-01.md) · [校园欺凌应对](../6-9岁/认知与心理/bullying-prevention-01.md) · [12–14 岁网络素养](../12-14岁/认知与心理/digital-literacy-01.md) |
+| **身体与发育** | 每晚尽量睡 9–10 小时、周末偏差不大；半年查一次视力；站姿双肩对称、每周有汗运动；均衡三餐防超重；了解青春期变化。 | [睡眠管理](身体能力/sleep-management-01.md) · [视力保护](身体能力/vision-protection-01.md) · [运动习惯](身体能力/sports-habits-01.md) · [营养与防超重](身体能力/nutrition-growth-weight-01.md) · [青春期启动准备](认知与心理/puberty-readiness-01.md) |
+| **学习与思维** | 能把大作业拆成步骤，平稳度过高年级抽象难度断层，考完能找出具体错因；看信息愿意追问出处。 | [自我调节学习](认知与心理/self-regulated-learning-01.md) · [高年级学业分化与小升初](认知与心理/upper-primary-academic-shift-01.md) · [历史与多元视角](认知与心理/historical-worldview-01.md) · [创新思维](认知与心理/innovative-thinking-01.md) |
+| **同伴与心理** | 同伴摩擦能修复、没被长期孤立；家里有平等沟通通道；能看穿短视频滤镜和饭圈消费陷阱。 | [青春期前情绪与沟通](认知与心理/preteen-emotions-and-communication-01.md) · [同伴关系](认知与心理/peer-relationships-01.md) · [触网、追星与容貌焦虑](认知与心理/media-idols-and-body-image-01.md) · [校园欺凌应对](../6-9岁/认知与心理/bullying-prevention-01.md) |
 | **表达与独立** | 能当众或在家里把观点讲清；对零花钱有基本预算和取舍。 | [演讲与公众表达](认知与心理/public-speaking-01.md) · [消费决策](认知与心理/financial-decision-01.md) |
 
 ---

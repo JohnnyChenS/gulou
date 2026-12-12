@@ -27,9 +27,9 @@ references:
 
 | 维度 | 可以观察的日常信号 | 对应深入阅读 |
 | --- | --- | --- |
-| **身体与精力** | 每晚大都能睡 9–12 小时、白天不嗜睡；看黑板不眯眼；每周有规律户外跑跳；换牙期护好六龄齿。 | [睡眠管理](身体能力/sleep-management-01.md) · [视力保护](身体能力/vision-protection-01.md) · [运动习惯](身体能力/sports-habits-01.md) · [营养与换牙护牙](身体能力/nutrition-oral-care-01.md) |
-| **学习与脑力** | 能听懂两三步指令并开干；卡住会说哪道题不会；逐步独立读短书、讲清一件日常小事。 | [学校学习习惯](认知与心理/school-learning-habits-01.md) · [独立阅读](认知与心理/independent-reading-01.md) · [口头表达](认知与心理/oral-expression-01.md) · [注意力与学习差异](认知与心理/learning-attention-differences-01.md) |
-| **情绪与社交** | 有 1–2 个能玩到一起的朋友；吵架或输了游戏后，提醒下能慢慢缓过来；回家愿意聊学校的事。 | [友谊技能](认知与心理/friendship-skills-01.md) · [校园欺凌应对](认知与心理/bullying-prevention-01.md) · [屏幕与游戏管理](认知与心理/screen-game-management-01.md) |
+| **身体与精力** | 每晚大都能睡 9–12 小时、白天不嗜睡；看黑板不眯眼；每周有规律户外跑跳；换牙期护好六龄齿。 | [睡眠管理](身体能力/sleep-management-01.md) · [视力保护](身体能力/vision-protection-01.md) · [运动习惯](身体能力/sports-habits-01.md) · [营养与换牙护牙](身体能力/nutrition-oral-care-01.md) · [家庭责任与生活自理](身体能力/chores-and-self-care-01.md) |
+| **学习与脑力** | 能听懂两三步指令并开干；卡住会说哪道题不会；逐步独立读短书、讲清一件日常小事。 | [幼小衔接与课堂适应](认知与心理/school-transition-adaptation-01.md) · [学校学习习惯](认知与心理/school-learning-habits-01.md) · [独立阅读](认知与心理/independent-reading-01.md) · [口头表达](认知与心理/oral-expression-01.md) · [注意力与学习差异](认知与心理/learning-attention-differences-01.md) |
+| **情绪与社交** | 有 1–2 个能玩到一起的朋友；吵架或输了游戏后，提醒下能慢慢缓过来；回家愿意聊学校的事。 | [挫折承受与输不起](认知与心理/frustration-and-perfectionism-01.md) · [友谊技能](认知与心理/friendship-skills-01.md) · [校园欺凌应对](认知与心理/bullying-prevention-01.md) · [屏幕与游戏管理](认知与心理/screen-game-management-01.md) |
 | **自主与探索** | 对某类书、搭建、运动或手工有好奇；提醒下能收拾书包和常用物品。 | [创造性思维](认知与心理/creative-thinking-01.md) · [花钱和存钱](认知与心理/money-concepts-01.md) |
 
 ---
