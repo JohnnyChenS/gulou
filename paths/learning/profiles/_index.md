@@ -10,6 +10,29 @@ references:
   - Ryan, R. M., & Deci, E. L. (2020). Intrinsic and extrinsic motivation from a self-determination theory perspective. Contemporary Educational Psychology, 61, 101860.
   - Rothbart, M. K. (2011). Becoming Who We Are: Temperament and Personality in Development. Guilford Press.
 tags: [个体差异, 学习画像, 差异化成长, 气质, 内在驱动力]
+agent_use:
+  primary_user: parent_and_youth
+  scope_domain: learner_profile
+  medical_risk_level: low
+  applies_to:
+    age_range: 3-18y
+    stage: 个体特质观察与差异化引导
+  intent_triggers:
+    - 家长不知道孩子适合什么兴趣方向，想做科学观察而不是盲目报班
+    - 家长纠结孩子内向、偏科或和同龄人节奏不一样怎么办
+  anti_patterns:
+    - 不要给孩子贴固定 MBTI、血型或伪科学“固定学习风格（VARK）”标签
+    - 不要把明显需要专业评估的发育/学习困难误当成“态度不端正”
+  publish_meta:
+    eligible_for_feed: true
+    formats: [xiaohongshu_carousel, wechat_article]
+    hook_one_liner: "别再用 MBTI 或“文科脑/理科脑”框住孩子：4 组科学观察线索帮你看懂他的启动开关。"
+    key_cards:
+      - 观察特质不是贴标签：看动态行为，找入口不设天花板
+      - 4 组科学观察维度：切入通道、能量节奏、内在驱动、异步发展
+      - 5 分钟家庭观察卡：不用花钱做测评也能挑对探索方向
+    mandatory_footer_warnings:
+      - 个体观察不替代发育行为儿科或专业心理评估；如持续出现多场景注意力、阅读书写或社交发展困扰，请及时寻求专业评估。
 ---
 
 # 看见每个孩子的不同：个体特质与学习画像

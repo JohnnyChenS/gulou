@@ -22,8 +22,29 @@ function assert(cond, msg) {
 console.log('Verifying built VitePress site...');
 
 // 1. Core files & static assets
-for (const file of ['index.html', 'directory.html', 'CNAME', 'favicon.png', 'logo.png']) {
+for (const file of ['index.html', 'directory.html', 'CNAME', 'favicon.png', 'logo.png', 'api/knowledge-index.json']) {
   assert(fs.existsSync(path.join(SITE, file)), `Missing built file: ${file}`);
+}
+
+// 1b. Static knowledge index integrity (for AI agents & feed bots)
+const indexPath = path.join(SITE, 'api', 'knowledge-index.json');
+if (fs.existsSync(indexPath)) {
+  try {
+    const idx = JSON.parse(fs.readFileSync(indexPath, 'utf8'));
+    assert(idx.schema_version === '1.0', `Unexpected knowledge-index schema_version: ${idx.schema_version}`);
+    assert(Array.isArray(idx.pages) && idx.pages.length >= 200, `Expected >= 200 indexed pages, got ${idx.pages?.length}`);
+    assert(idx.pages.length === idx.total_pages, 'knowledge-index total_pages mismatch');
+    assert(idx.agent_ready_pages >= 30, `Expected >= 30 agent_ready_pages, got ${idx.agent_ready_pages}`);
+    assert(idx.feed_eligible_pages >= 9, `Expected >= 9 feed_eligible_pages, got ${idx.feed_eligible_pages}`);
+    const badCanon = idx.pages.filter(p => !String(p.canonical_url || '').startsWith('https://gulou.school/'));
+    assert(badCanon.length === 0, `${badCanon.length} page(s) have invalid canonical_url`);
+    console.log(
+      `  ✓ Knowledge index verified (${idx.total_pages} pages, ` +
+      `${idx.agent_ready_pages} agent-ready, ${idx.feed_eligible_pages} feed-eligible)`,
+    );
+  } catch (err) {
+    assert(false, `Failed to parse api/knowledge-index.json: ${err.message}`);
+  }
 }
 
 // 2. Sidebar links & label quality
@@ -73,7 +94,7 @@ if (fs.existsSync(chunksDir)) {
       storeFields: ['title', 'titles'],
       tokenize: cjkTokenize,
     });
-    for (const term of ['发热', '拍嗝', '黄疸', '产后抑郁', '情绪调节', 'Write-Ahead Log']) {
+    for (const term of ['发热', '拍嗝', '黄疸', '产后抑郁', '情绪调节', '差异化探索', '学习画像']) {
       const hits = ms.search(term, { prefix: true, fuzzy: 0.2, boost: { title: 4, text: 2, titles: 1 } });
       assert(hits.length > 0, `Search index returned 0 hits for query: ${term}`);
     }

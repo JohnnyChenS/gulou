@@ -1,10 +1,36 @@
 ---
+id: interest-language-global-vision-index
 domain: language
 name: 语言发展与英语全球视野
 description: 母语表达打底 + 0 岁到成年的英语全球视野连续路线
 age_range: 0y+
 estimated_duration: 按阶段与目标持续演进
 review_status: draft
+tags: [英语学习, 全球视野, 母语发展, 分级阅读, 终身学习]
+agent_use:
+  primary_user: parent_youth_and_adult
+  scope_domain: language_vision
+  medical_risk_level: low
+  applies_to:
+    age_range: 0y+
+    stage: 0岁到成年英语与母语发展
+  intent_triggers:
+    - 家长想给孩子做 0-18 岁家庭英语启蒙和分级阅读规划
+    - 成年人想重新捡起英语，用原版资料和播客拓展全球视野
+  anti_patterns:
+    - 不要为了学英语而刻意放弃家庭自然母语交流
+    - 不要让孩子或成年人陷入脱离语境的枯燥死背单词表
+  publish_meta:
+    eligible_for_feed: true
+    formats: [xiaohongshu_carousel, wechat_article]
+    hook_one_liner: "母语决定思考深度，英语是打开世界一手知识的望远镜：一份从 0 岁到成年的实用路线。"
+    key_cards:
+      - 0–6 岁磨耳朵与家庭共读：无痛起步不焦虑
+      - 6–12 岁自然拼读与分级阅读：从听懂过渡到自主读原版
+      - 12–18 岁跳出刷题：用英语直读一手科普、公开课与真实表达
+      - 18+ 成年人精进：每天 15 分钟重拾原版书、播客与行业文档
+    mandatory_footer_warnings:
+      - 多语家庭请继续使用最自然的家庭语言；如婴幼儿母语理解与表达持续明显落后于同龄，请优先咨询儿科或言语语言治疗专业人员。
 ---
 
 # 语言发展与英语全球视野

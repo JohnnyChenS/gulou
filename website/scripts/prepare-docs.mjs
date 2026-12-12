@@ -544,6 +544,72 @@ function renderDirectoryMarkdown(sidebar, totalPages) {
   return lines.join('\n');
 }
 
+const SITE_ORIGIN = 'https://gulou.school';
+
+function inferScopeDomain(rel, agentUse) {
+  if (agentUse && typeof agentUse.scope_domain === 'string' && agentUse.scope_domain.trim()) {
+    return agentUse.scope_domain.trim();
+  }
+  if (rel.startsWith('interests/language/')) return 'language_vision';
+  if (rel.startsWith('interests/')) return 'youth_exploration';
+  if (rel.startsWith('paths/learning/profiles/')) return 'learner_profile';
+  if (rel.startsWith('stages/家庭期（25-45岁）/育儿指导/')) return 'parenting';
+  if (rel.startsWith('stages/青春期（14-18岁）/')) return 'youth_self';
+  return 'personal_growth';
+}
+
+function buildKnowledgeIndex(allPagesByRel) {
+  const pages = Array.from(allPagesByRel.values())
+    .sort((a, b) => a.rel.localeCompare(b.rel, 'en'))
+    .map(page => {
+      const fm = page.fm || {};
+      const agentUse = fm.agent_use && typeof fm.agent_use === 'object' ? fm.agent_use : null;
+      const publishMeta = agentUse && agentUse.publish_meta && typeof agentUse.publish_meta === 'object'
+        ? agentUse.publish_meta
+        : null;
+      const scopeDomain = inferScopeDomain(page.rel, agentUse);
+      const fallbackId = page.url.replace(/^\/|\/$/g, '').replace(/\//g, '-') || 'home';
+
+      return {
+        id: fm.id ? String(fm.id) : fallbackId,
+        title: page.title,
+        description: page.description,
+        path: page.rel,
+        url: page.url,
+        canonical_url: `${SITE_ORIGIN}${page.url}`,
+        stage: fm.stage != null ? String(fm.stage) : null,
+        age_range: fm.age_range != null ? String(fm.age_range) : null,
+        domain: fm.domain ? String(fm.domain) : null,
+        topic: fm.topic ? String(fm.topic) : null,
+        tags: Array.isArray(fm.tags) ? fm.tags.map(String) : [],
+        references: Array.isArray(fm.references) ? fm.references.map(String) : [],
+        review_status: fm.review_status ? String(fm.review_status) : 'draft',
+        scope_domain: scopeDomain,
+        has_agent_use: Boolean(agentUse),
+        eligible_for_feed: Boolean(publishMeta && publishMeta.eligible_for_feed),
+        ...(agentUse ? { agent_use: agentUse } : {}),
+      };
+    });
+
+  return {
+    schema_version: '1.0',
+    site_origin: SITE_ORIGIN,
+    generated_at: new Date().toISOString(),
+    allowed_scope_domains: [
+      'parenting',
+      'youth_self',
+      'youth_exploration',
+      'learner_profile',
+      'language_vision',
+      'personal_growth',
+    ],
+    total_pages: pages.length,
+    agent_ready_pages: pages.filter(p => p.has_agent_use).length,
+    feed_eligible_pages: pages.filter(p => p.eligible_for_feed).length,
+    pages,
+  };
+}
+
 function main() {
   console.log('Preparing VitePress content from gulou-core...');
 
@@ -638,8 +704,22 @@ function main() {
   const directoryMd = renderDirectoryMarkdown(sidebar, allPagesByRel.size);
   fs.writeFileSync(path.join(CONTENT_OUT, 'directory.md'), directoryMd, 'utf8');
 
+  // Export static public knowledge index for AI agents & content distribution (/api/knowledge-index.json)
+  const knowledgeIndex = buildKnowledgeIndex(allPagesByRel);
+  const apiOutDir = path.join(PUBLIC_OUT, 'api');
+  fs.mkdirSync(apiOutDir, { recursive: true });
+  fs.writeFileSync(
+    path.join(apiOutDir, 'knowledge-index.json'),
+    JSON.stringify(knowledgeIndex, null, 2),
+    'utf8',
+  );
+
   console.log(`  ✓ Synced ${allPagesByRel.size} markdown pages and ${allAssets.length} assets`);
   console.log(`  ✓ Generated global sidebar tree & /directory sitemap`);
+  console.log(
+    `  ✓ Exported /api/knowledge-index.json (${knowledgeIndex.total_pages} pages, ` +
+    `${knowledgeIndex.agent_ready_pages} agent-ready, ${knowledgeIndex.feed_eligible_pages} feed-eligible)`,
+  );
 
   if (brokenLinks.length > 0) {
     console.warn(`  ⚠ Found ${brokenLinks.length} broken internal markdown link(s):`);
