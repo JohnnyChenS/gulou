@@ -24,7 +24,7 @@ hero:
 features:
   - icon: 👶
     title: 0–3 岁：产前到三岁完整指南
-    details: 统一收拢 15 章成长主线与 26 篇日常护理、身体能力、认知心理专题，既能按月龄顺着读，也能按问题直接查。
+    details: 统一收拢 15 章成长主线与 28 篇日常护理、身体能力、认知心理专题，既能按月龄顺着读，也能按问题直接查。
     link: /stages/family/parenting/0-3/
     linkText: 进入 0–3 岁总览
   - icon: 🏡

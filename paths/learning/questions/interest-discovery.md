@@ -8,7 +8,7 @@ estimated_duration: 按兴趣持续实践
 page_type: route
 route_group: learning-question
 route_key: interest-discovery
-route_order: 3
+route_order: 2
 route_label: 发现兴趣
 route_group_mode: alternatives
 chapters: []

@@ -71,5 +71,5 @@ related_prompts: [youth-mental-mood-crisis-self-help-01, youth-academics-study-p
 ## 延伸阅读
 
 - [情绪自救与求助指南](../心理健康/mood-crisis-self-help-01.md) — 失恋、被孤立或关系受挫后情绪跌到谷底时
-- [校园欺凌识别、应对与自我保护](../../家庭期（25-45岁）/育儿指导/6-9岁/认知与心理/bullying-prevention-01.md) — 遭遇欺凌时的具体取证与维权路径
+- [中学阶段的校园欺凌、孤立与网络暴力应对](../../家庭期（25-45岁）/育儿指导/12-14岁/认知与心理/adolescent-bullying-and-cyberbullying-01.md) — 遭遇宿舍排挤、孤立或网暴时的留证与维权路径
 - [返回青春期本人总览](../_index.md)

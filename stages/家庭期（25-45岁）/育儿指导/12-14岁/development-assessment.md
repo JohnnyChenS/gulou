@@ -4,6 +4,10 @@ age_range: 12-14岁
 type: development-assessment
 description: 12-14 岁发展观察框架（父母视角）
 review_status: draft
+references:
+  - 中华人民共和国教育部等十七部门 (2023). 全面加强和改进新时代学生心理健康工作专项行动计划（2023—2025年）.
+  - World Health Organization (2021). Adolescent Mental Health.
+  - American Academy of Pediatrics (AAP). Bright Futures Guidelines — Early Adolescence (11–14 Years).
 ---
 
 # 12–14 岁发展观察框架
@@ -17,7 +21,7 @@ review_status: draft
 | 观察主线 | 重点留意什么 | 配套专题 |
 | --- | --- | --- |
 | 1. 沟通、身体与独立 | 家里有不带盘问的开口方式吗？身体、早恋与安全边界清楚吗？能稳妥应对日常通勤和生活费吗？ | [亲子沟通](认知与心理/puberty-communication-01.md) · [身体与性教育](认知与心理/body-development-01.md) · [暗恋与边界](认知与心理/early-romance-and-boundaries-01.md) · [独立出行与照料](身体能力/daily-independence-and-safety-01.md) |
-| 2. 学习、同伴与情绪 | 能否把学业拆成具体卡点？面对排名和分流还能缓过来吗？有没有被排斥网暴或早期拒学信号？ | [学业时间管理](认知与心理/academic-time-management-01.md) · [分流与抗挫](认知与心理/exam-streaming-and-resilience-01.md) · [拒学与情绪识别](认知与心理/early-adolescent-mood-and-school-refusal-01.md) · [同伴关系](认知与心理/peer-relationship-deep-01.md) · [网络素养](认知与心理/digital-literacy-01.md) |
+| 2. 学习、同伴与情绪 | 能否把学业拆成具体卡点？面对排名和分流还能缓过来吗？有没有被排斥网暴或早期拒学信号？ | [学业时间管理](认知与心理/academic-time-management-01.md) · [分流与抗挫](认知与心理/exam-streaming-and-resilience-01.md) · [拒学与情绪识别](认知与心理/early-adolescent-mood-and-school-refusal-01.md) · [中学欺凌与网暴](认知与心理/adolescent-bullying-and-cyberbullying-01.md) · [同伴关系](认知与心理/peer-relationship-deep-01.md) · [网络素养](认知与心理/digital-literacy-01.md) |
 | 3. 自主与身体精力 | 睡眠、营养和运动托得住白天吗？能否参与定目标、复盘错题，并在试错中认识自己？ | [睡眠与生物钟](身体能力/sleep-and-circadian-01.md) · [营养与体态](身体能力/nutrition-growth-posture-01.md) · [体育中考平衡](身体能力/sports-fitness-01.md) · [元认知策略](认知与心理/metacognition-learning-strategies-01.md) · [自我认同](认知与心理/identity-exploration-01.md) |
 
 ## 1 分钟家庭观察记录卡

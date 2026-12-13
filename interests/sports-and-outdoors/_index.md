@@ -23,7 +23,8 @@ agent_use:
   interest_signals:
     - 一放学就想跑去操场打球、骑车、攀爬，身体协调性或耐力好
     - 在团队配合、比赛规则或户外辨路搭帐篷中特别专注有担当
-  entry_modes: [hands-on, social-collaborative]
+  entry_modes: [hands-on]
+  motivation_drivers: [challenge-mastery, social-helping]
   anti_patterns:
     - 不要在青春期前过早逼孩子全年单一专项高强度训练，极易造成劳损和厌倦
     - 不要带未成年人走无标识野路、野泳或忽视高温雷暴与失温风险
@@ -54,7 +55,7 @@ agent_use:
 - 对球类配合、骑行、游泳、攀岩、轮滑或长距离步行很有耐心。
 - 输了球会难过，但擦干眼泪还想复盘“下次怎么打赢”。
 
-这条路线非常适合[动手身体型和社交协作型切入通道](../../paths/learning/profiles/entry-modes-and-strengths.md)的孩子，也与[自然博物观察](../science-and-nature/_index.md)天然互补。
+这条路线非常适合[动手试错型切入通道](../../paths/learning/profiles/entry-modes-and-strengths.md)和[挑战闯关/关系助人驱动](../../paths/learning/profiles/motivation-drivers.md)的孩子，也与[自然博物观察](../science-and-nature/_index.md)天然互补。
 
 ## 3 个年龄阶段路线
 

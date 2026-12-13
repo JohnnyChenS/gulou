@@ -213,8 +213,67 @@ function buildSidebarTree(allPagesByRel) {
     };
   }
 
+  // Explicit logical Chinese reading order for key folders (unlisted files fall back to alpha)
+  const FOLDER_ORDER = {
+    'stages/家庭期（25-45岁）/育儿指导/0-3岁/日常护理/': [
+      'holding-newborn-01.md',
+      'feeding-guide-01.md',
+      'burping-guide-01.md',
+      'diaper-changing-01.md',
+      'crying-checklist-01.md',
+      'newborn-sleep-01.md',
+      'colic-relief-01.md',
+      'bathing-care-01.md',
+      'vaccination-guide-01.md',
+      'fever-and-febrile-seizure-01.md',
+      'complementary-feeding-and-oral-care-01.md',
+      'home-travel-safety-01.md',
+      'toilet-readiness-01.md',
+    ],
+    'stages/家庭期（25-45岁）/育儿指导/0-3岁/身体能力/': [
+      'gross-motor-01.md',
+      'fine-motor-01.md',
+      'oral-motor-01.md',
+      'sensory-integration-01.md',
+    ],
+    'stages/家庭期（25-45岁）/育儿指导/0-3岁/认知与心理/': [
+      'attachment-01.md',
+      'emotional-co-regulation-01.md',
+      'joint-attention-01.md',
+      'object-permanence-01.md',
+      'symbolic-thinking-01.md',
+      'early-reading-01.md',
+      'screen-time-01.md',
+      'self-awareness-01.md',
+      'toddler-autonomy-01.md',
+      'toddler-social-play-01.md',
+      'toddler-rules-boundaries-01.md',
+    ],
+    'stages/家庭期（25-45岁）/育儿指导/父母自身/产后调适/': [
+      'parental-wellbeing-01.md',
+      'sleep-deprivation-01.md',
+      'postpartum-depression-01.md',
+    ],
+    'stages/家庭期（25-45岁）/育儿指导/父母自身/育儿压力/': [
+      'parenting-anxiety-01.md',
+      'perfectionism-trap-01.md',
+      'comparison-anxiety-01.md',
+    ],
+    'stages/家庭期（25-45岁）/育儿指导/父母自身/关系维护/': [
+      'couple-adjustment-01.md',
+      'intergenerational-parenting-01.md',
+      'parenting-support-network-01.md',
+    ],
+    'stages/家庭期（25-45岁）/育儿指导/父母自身/自我照顾/': [
+      'parent-me-time-01.md',
+      'identity-maintenance-01.md',
+      'parent-health-01.md',
+    ],
+  };
+
   function folderItems(prefix, { exclude = [], sortFn } = {}) {
     const excludeSet = new Set(exclude);
+    const priorityList = FOLDER_ORDER[prefix];
     const matching = Array.from(allPagesByRel.values()).filter(p => {
       if (!p.rel.startsWith(prefix)) return false;
       const rest = p.rel.slice(prefix.length);
@@ -225,6 +284,15 @@ function buildSidebarTree(allPagesByRel) {
     matching.sort(sortFn || ((a, b) => {
       if (a.rel.endsWith('/_index.md')) return -1;
       if (b.rel.endsWith('/_index.md')) return 1;
+      if (priorityList) {
+        const nameA = a.rel.slice(prefix.length);
+        const nameB = b.rel.slice(prefix.length);
+        const idxA = priorityList.indexOf(nameA);
+        const idxB = priorityList.indexOf(nameB);
+        if (idxA !== -1 && idxB !== -1) return idxA - idxB;
+        if (idxA !== -1) return -1;
+        if (idxB !== -1) return 1;
+      }
       return a.rel.localeCompare(b.rel, 'en', { numeric: true });
     }));
     return matching.map(p => pageItem(p.rel)).filter(Boolean);
@@ -318,8 +386,14 @@ function buildSidebarTree(allPagesByRel) {
         collapsed: true,
         items: parentSupportItems,
       },
-      pageItem(`${parentingBase}reading-materials.md`, '按年龄选书与共读'),
-      pageItem(`${parentingBase}play-materials.md`, '按年龄选玩具与活动'),
+      {
+        text: '选书与玩教具参考',
+        collapsed: true,
+        items: [
+          pageItem(`${parentingBase}reading-materials.md`, '按年龄选书与共读'),
+          pageItem(`${parentingBase}play-materials.md`, '按年龄选玩具与活动'),
+        ].filter(Boolean),
+      },
     ].filter(Boolean),
   };
 
@@ -369,8 +443,6 @@ function buildSidebarTree(allPagesByRel) {
           ...folderItems(questionsBase, { exclude: [`${questionsBase}_index.md`] }),
         ].filter(Boolean),
       },
-      pageItem('paths/language/mother-tongue.md'),
-      pageItem('paths/language/english.md'),
     ].filter(Boolean),
   };
 
@@ -405,6 +477,8 @@ function buildSidebarTree(allPagesByRel) {
         collapsed: true,
         items: [
           pageItem('interests/language/_index.md', '语言与英语视野总览'),
+          pageItem('paths/language/english.md', '英语快速选起点'),
+          pageItem('paths/language/mother-tongue.md', '母语发展速查路径'),
           {
             text: '英语与全球视野（0 岁–成年）',
             collapsed: true,
@@ -437,8 +511,8 @@ function buildSidebarTree(allPagesByRel) {
       pageItem('stages/_index.md', '按当前处境开始'),
       pageItem('stages/大学期（18-22岁）/_index.md', '大学期（18–22 岁）'),
       pageItem('stages/职场开始（22-28岁）/_index.md', '职场开始（22–28 岁）'),
-      pageItem('stages/职场发展（28-40岁）/_index.md', '职场发展（28–40 岁）'),
       pageItem('stages/家庭期（25-45岁）/_index.md', '家庭期（25–45 岁）'),
+      pageItem('stages/职场发展（28-40岁）/_index.md', '职场发展（28–40 岁）'),
       pageItem('stages/中年期（40-60岁）/_index.md', '中年期（40–60 岁）'),
       pageItem('stages/老年期（60+岁）/_index.md', '老年期（60+ 岁）'),
       pageItem('stages/老年期（60+岁）/认知保持/brain-health-01.md', '老年脑健康与认知保持'),
@@ -504,7 +578,20 @@ function countLinks(items) {
   return count;
 }
 
-function renderDirectoryMarkdown(sidebar, totalPages) {
+function renderDirectoryMarkdown(sidebar) {
+  // Count exact public pages rendered in the directory (excluding /directory itself)
+  const visibleSections = sidebar
+    .map(section => {
+      if (section.text === '快速导航') {
+        const kept = (section.items || []).filter(i => i.link !== '/directory');
+        return kept.length ? { ...section, text: '起点与导览', items: kept } : null;
+      }
+      return section;
+    })
+    .filter(Boolean);
+
+  const visibleCount = countLinks(visibleSections);
+
   const lines = [
     '---',
     'title: 全站目录总览',
@@ -514,23 +601,34 @@ function renderDirectoryMarkdown(sidebar, totalPages) {
     '',
     '# 全站目录总览',
     '',
-    `这里列出鼓楼知识库全部 **${totalPages} 篇**公开文档。你可以直接从下方目录点击阅读，也可以随时在左侧目录树展开任意分支，或按 \`Cmd + K\`（Windows/Linux 为 \`Ctrl + K\`）全站搜索关键词。`,
+    `这里列出鼓楼知识库全部 **${visibleCount} 篇**公开阅读文档。你可以直接从下方目录点击阅读，也可以随时在左侧目录树展开任意分支，或按 \`Cmd + K\`（Windows/Linux 为 \`Ctrl + K\`）全站搜索关键词。`,
     '',
   ];
 
   function renderItems(items, depth = 0) {
+    if (depth === 1) {
+      // Render direct leaf links before ### subgroups so leaves are never absorbed under a prior ### heading
+      const leaves = items.filter(i => !(Array.isArray(i.items) && i.items.length > 0));
+      const groups = items.filter(i => Array.isArray(i.items) && i.items.length > 0);
+      for (const leaf of leaves) {
+        if (leaf.link) lines.push(`- [${leaf.text}](${leaf.link})`);
+      }
+      for (const grp of groups) {
+        const heading = grp.link ? `[${grp.text}](${grp.link})` : grp.text;
+        lines.push('', `### ${heading}`, '');
+        renderItems(grp.items, depth + 1);
+        lines.push('');
+      }
+      return;
+    }
+
     for (const item of items) {
-      if (item.link === '/directory' || item.text === '快速导航') continue;
+      if (item.link === '/directory') continue;
       if (Array.isArray(item.items) && item.items.length > 0) {
         if (depth === 0) {
           const n = countLinks([item]);
           lines.push(`## ${item.text}（${n} 篇）`, '');
           if (item.link) lines.push(`- [**${item.text}**（总入口）](${item.link})`);
-          renderItems(item.items, depth + 1);
-          lines.push('');
-        } else if (depth === 1) {
-          const heading = item.link ? `[${item.text}](${item.link})` : item.text;
-          lines.push('', `### ${heading}`, '');
           renderItems(item.items, depth + 1);
           lines.push('');
         } else {
@@ -546,7 +644,7 @@ function renderDirectoryMarkdown(sidebar, totalPages) {
     }
   }
 
-  renderItems(sidebar, 0);
+  renderItems(visibleSections, 0);
   return lines.join('\n');
 }
 
@@ -707,7 +805,7 @@ function main() {
   );
 
   // Generate full-site directory page (/directory)
-  const directoryMd = renderDirectoryMarkdown(sidebar, allPagesByRel.size);
+  const directoryMd = renderDirectoryMarkdown(sidebar);
   fs.writeFileSync(path.join(CONTENT_OUT, 'directory.md'), directoryMd, 'utf8');
 
   // Export static public knowledge index for AI agents & content distribution (/api/knowledge-index.json)

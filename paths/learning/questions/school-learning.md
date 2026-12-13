@@ -1,4 +1,5 @@
 ---
+id: learning-question-school-learning
 page_type: route
 route_group: learning-question
 route_key: school-learning
@@ -9,6 +10,11 @@ chapters: []
 name: 任务总是卡住，先找出哪一步
 description: 从一个真实任务辨认要求、第一步、理解和状态
 stage: 3-14
+domain: learning-and-exploration
+review_status: draft
+references:
+  - Dunlosky, J., et al. (2013). Improving Students' Learning With Effective Learning Techniques. Psychological Science in the Public Interest, 14(1), 4-58.
+  - Zimmerman, B. J. (2002). Becoming a Self-Regulated Learner. Theory Into Practice, 41(2), 64-70.
 ---
 
 # 任务总是卡住，先找出哪一步
@@ -43,6 +49,7 @@ stage: 3-14
 
 ## 需要时查对应材料
 
+- 任务老是开不了头、偏科或需要换入口：[个体特质与学习画像](../profiles/_index.md)（重点看[切入通道](../profiles/entry-modes-and-strengths.md)与[异步发展](../profiles/asynchronous-development.md)）。
 - 收拾或游戏时反复忘记步骤：[日常任务中的执行功能](../../../stages/家庭期（25-45岁）/育儿指导/3-6岁/认知与心理/executive-function-01.md)。
 - 不知道怎样开始：[学校学习习惯](../../../stages/家庭期（25-45岁）/育儿指导/6-9岁/认知与心理/school-learning-habits-01.md)。
 - 阅读理解卡住：[独立阅读](../../../stages/家庭期（25-45岁）/育儿指导/6-9岁/认知与心理/independent-reading-01.md)。

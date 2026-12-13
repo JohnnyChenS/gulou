@@ -22,7 +22,8 @@ agent_use:
   interest_signals:
     - 逛超市会比单价、算折扣，对“商店怎么赚钱”或压岁钱怎么花很上心
     - 爱当小班长或活动组织者，看到社区或校园小问题爱琢磨怎么改进
-  entry_modes: [social-collaborative, logic-pattern]
+  entry_modes: [logic-pattern, story-language]
+  motivation_drivers: [social-helping, challenge-mastery]
   anti_patterns:
     - 不要把财商教成唯利是图或靠“洗碗给钱”把亲情全部货币化
     - 不要让未成年人接触网贷、投机炒作、刷单兼职或绕开监护人的大额交易
@@ -49,7 +50,7 @@ agent_use:
 - 天生爱张罗事，喜欢组织同学分工玩游戏、办小活动或协调矛盾。
 - 看到小区垃圾分类混乱、流浪动物或老人不便，会认真琢磨“我能不能出份力”。
 
-这条路线特别适合[社交协作型和逻辑规律型切入通道](../../paths/learning/profiles/entry-modes-and-strengths.md)的孩子，也常与[表达与人文观察](../expression-and-humanities/_index.md)携手落地。
+这条路线特别适合[规律逻辑型或故事语言型切入通道](../../paths/learning/profiles/entry-modes-and-strengths.md)且偏[关系助人驱动](../../paths/learning/profiles/motivation-drivers.md)的孩子，也常与[表达与人文观察](../expression-and-humanities/_index.md)携手落地。
 
 ## 3 个年龄阶段路线
 
