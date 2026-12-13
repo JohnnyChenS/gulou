@@ -47,6 +47,19 @@ tags: [成人英语, 全球视野, 原版阅读, 职场沟通, 终身学习]
 
 别指望加班回家还能苦读一小时。把英语绑进每天必做的事：通勤听 15 分钟播客、午休读 1 篇短文、睡前翻 3 页原版书。
 
+## 18+ 成年人原版书参考书目（按目标即选即读）
+
+成年人挑英文原版书，**千万别从晦涩文学名著硬啃**。优先选逻辑直白、贴近当下生活或工作的非虚构，读完第一本的成就感会彻底打破畏难情绪：
+
+| 你的当下目标 | 精选原版参考书目 | 作者 | 阅读门槛与收获 |
+| --- | --- | --- | --- |
+| **无痛读完第一本原版书** | *Atomic Habits* / *The Psychology of Money* | James Clear / Morgan Housel | 句式短平快、故事多、每章独立，是最适合上班族每天读 3 页的起步书。 |
+| **打开全球数据与世界观** | *Factfulness* / *Outliers* | Hans Rosling / Malcolm Gladwell | 用全球一手数据和清晰案例打破认知偏见，读起来顺滑又有启发。 |
+| **深度决策与跨学科视野** | *Thinking, Fast and Slow* / *Guns, Germs, and Steel* | Daniel Kahneman / Jared Diamond | 进阶慢读之选。不必从头硬啃，按最感兴趣的章节跳读就很有收获。 |
+| **商业传记与地道叙事** | *Shoe Dog* / *Steve Jobs* | Phil Knight / Walter Isaacson | 真实创业与科技史叙事，顺手积累大量鲜活的职场和商业表达。 |
+| **职场清晰写作案头书** | *On Writing Well* / *The Elements of Style* | William Zinsser / Strunk & White | 专治中式绕弯和冗长公文腔，邮件、方案和英文文档立刻变清爽。 |
+| **新手父母边育儿边学英语** | *Caring for Your Baby and Young Child* / *The Read-Aloud Handbook* / *Thirty Million Words* | AAP / Jim Trelease / Dana Suskind | 顺手查一手权威育儿与语言发展指南，陪娃成长和英文精进一举两得。 |
+
 > [!TIP]
 > **给父母的定心丸**
 > 哪怕你英语底子一般，只要孩子看见你为了读懂一本原版书或纪录片去查词、去学，你已经做了最好的终身学习示范。

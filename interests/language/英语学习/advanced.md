@@ -44,6 +44,19 @@ tags: [原版阅读, 学术英语, 全球视野, 真实表达, 青少年英语]
 
 先自己写、自己说。再请 AI 模拟口语对练、挑出不地道表达，或把难文章讲通俗。守住独立思考，见[AI 时代的学习与防依赖](../../../stages/家庭期（25-45岁）/育儿指导/14-18岁/认知与心理/learning-with-ai-01.md)。
 
+## 12–18 岁原版深度阅读与思辨参考书目
+
+这一阶段把选书权交给青少年自己。从**小说、科普非虚构、思维与写作**三类里，各挑 1 本真正让你好奇的先读起来：
+
+| 方向 | 精选原版参考书目 | 作者 | 为什么值得读（附难度提示） |
+| --- | --- | --- | --- |
+| **初中友好：校园与同理心** | *Wonder* / *Holes* | R. J. Palacio / Louis Sachar | 对话自然、情节抓人，是最容易一口气读完的青少年原版小说入门。 |
+| **初高中：反乌托邦与思辨** | *The Giver* / *Animal Farm* | Lois Lowry / George Orwell | 用词克制但立意深刻，非常适合练读后“三句话观点输出”。 |
+| **长篇耐力：奇幻与叙事** | *The Hobbit* / *Harry Potter* 系列 | J. R. R. Tolkien / J. K. Rowling | 故事熟悉度高、高频词反复复现，最适合练出读厚原版书的耐力。 |
+| **理科脑洞与科学史** | *What If?* / *A Short History of Nearly Everything* | Randall Munroe / Bill Bryson | 用物理和幽默解答奇葩问题或科学史（后者偏难时可先读青少版）。 |
+| **宏观视野与批判思维** | *Sapiens: A Brief History of Humankind* / *Asking the Right Questions* | Yuval Noah Harari / M. Neil Browne | 适合高中段挑战：直接看英文长文如何提出论点、摆出证据与反驳。 |
+| **简洁英文写作工具书** | *The Elements of Style* | William Strunk Jr. & E. B. White | 不到百页的写作经典，帮你戒掉堆砌长难句，写出干脆利落的英文。 |
+
 > [!TIP]
 > **课内考试和真实视野冲突吗？**
 > 不仅不冲突，反而相互托底。每周坚持读原版材料、听英文科普，阅读速度和语感会明显提档；再配合课内针对性练习（如高考读后续写与语法填空），提分更省力。
