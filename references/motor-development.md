@@ -15,11 +15,11 @@
 
 ## 感觉统合
 
-- Ayres, A. J. (1972). Sensory integration and learning disorders. *Western Psychological Services*.
+- Ayres, A. J. (1972). *Sensory Integration and Learning Disorders*. Western Psychological Services.
 
 ## 长期运动员发展
 
-- Balyi, I., & Hamilton, A. (2004). Long-term athlete development. *Coaches Association of Canada*.
+- Balyi, I., & Hamilton, A. (2004). Long-term athlete development: Trainability in childhood and adolescence. *Olympic Coach*, 16(1), 4-9.（另见 Coaching Association of Canada LTAD 框架）
 - Côté, J., Baker, J., & Abernethy, B. (2007). Practice and play in the development of sport expertise. In G. Tenenbaum & R. C. Eklund (Eds.), *Handbook of Sport Psychology* (3rd ed.). Wiley.
 
 ## 青春期运动发展
@@ -29,7 +29,7 @@
 ## 运动训练指南
 
 - American College of Sports Medicine. (2022). *ACSM's Guidelines for Exercise Testing and Prescription* (11th ed.). Wolters Kluwer.
-- National Strength and Conditioning Association. (2009). Youth resistance training. *Strength and Conditioning Journal*, 31(3), 55-63.
+- Faigenbaum, A. D., Kraemer, W. J., Blimkie, C. J., et al. (2009). Youth resistance training: Updated position statement paper from the National Strength and Conditioning Association. *Journal of Strength and Conditioning Research*, 23(5 Suppl), S60-S79. https://doi.org/10.1519/JSC.0b013e31819df407
 
 ## 老年人运动
 
@@ -40,9 +40,5 @@
 ## 肌少症
 
 - Rosenberg, I. H. (1997). Sarcopenia: Origins and clinical relevance. *The Journal of Nutrition*, 127(5), 990S-991S.
-
-## 脑神经发育与运动
-
-- Steinberg, L. (2008). A social neuroscience perspective on adolescent risk-taking. *Developmental Review*, 28(1), 78-106.
 
 [返回资料入口](_index.md) · [继续年龄阅读](../stages/家庭期（25-45岁）/育儿指导/_index.md)

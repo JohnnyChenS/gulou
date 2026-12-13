@@ -13,7 +13,10 @@ tags: [动手制造, 工程思维, 设计思维, 原型迭代, 差异化探索]
 agent_use:
   primary_user: parent_and_youth
   scope_domain: youth_exploration
-  medical_risk_level: none
+  medical_risk_level: moderate
+  urgent_red_flags:
+    - 严禁拆解通电或含高压电容的旧家电（如微波炉、旧电源、显像管设备），触电或电弧灼伤立即切断电源并拨打 120
+    - 锂电池鼓包发烫或刺穿起火立即远离隔离；儿童疑似误吞纽扣电池立即急诊拍片，绝不催吐
   applies_to:
     age_range: 6-18y
     stage: 学龄与青春期差异化探索

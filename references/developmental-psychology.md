@@ -6,7 +6,7 @@
 
 依恋研究帮助讨论孩子怎样在关系中寻求支持；执行功能讨论等待、记住步骤和转换等过程；身份研究讨论人如何理解自己的角色与选择。这些研究视角不等于给个人定性，也不为统一年龄、次数或疗效提供自动依据。
 
-以下保留经典书目作为背景记录，未逐项重新阅读全文。不同理论与时代的研究方法、样本和限制不同；具体行动建议仍要核对直接依据。本文修正了 Butler 1963 年论文的题名、期刊和页码，依据 [PubMed 书目记录](https://pubmed.ncbi.nlm.nih.gov/14017386/)。
+以下整理各主题的经典理论与实证文献，方便追溯概念背景。不同时代的研究样本和方法各有局限，具体家庭实践请结合正文与最新权威指南。
 
 ## 经典理论
 
@@ -18,8 +18,9 @@
 
 ## 执行功能与自我调节
 
-- Zelazo, P. D., & Carlson, S. M. (2012). Hot and cool executive function in childhood and adolescence. *Developmental Psychopathology*, 24(4), 1015-1037.
-- Mischel, W., Shoda, Y., & Rodriguez, M. L. (1989). Delay of gratification in children. *Science*, 244(4907), 933-938.
+- Zelazo, P. D., & Carlson, S. M. (2012). Hot and cool executive function in childhood and adolescence: Development and plasticity. *Child Development Perspectives*, 6(4), 354-360. https://doi.org/10.1111/j.1750-8606.2012.00246.x
+- Mischel, W., Shoda, Y., & Rodriguez, M. L. (1989). Delay of gratification in children. *Science*, 244(4907), 933-938.（后续大规模复现与社会经济变量讨论见 Watts, T. W., Duncan, G. J., & Quan, H., 2018, *Psychological Science*, 29(7), 1159-1177.）
+- Steinberg, L. (2008). A social neuroscience perspective on adolescent risk-taking. *Developmental Review*, 28(1), 78-106. https://doi.org/10.1016/j.dr.2007.08.002
 
 ## 心理理论
 

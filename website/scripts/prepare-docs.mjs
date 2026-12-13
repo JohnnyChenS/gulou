@@ -371,7 +371,6 @@ function buildSidebarTree(allPagesByRel) {
       },
       pageItem('paths/language/mother-tongue.md'),
       pageItem('paths/language/english.md'),
-      pageItem('paths/agent-mvp/0-3-parenting-weekly-plan.md'),
     ].filter(Boolean),
   };
 
@@ -454,9 +453,16 @@ function buildSidebarTree(allPagesByRel) {
       pageItem('references/_index.md', '资料与证据总览'),
       ...folderItems('references/', { exclude: ['references/_index.md'] }),
       pageItem('roadmap.md'),
-      pageItem('paths/reading-progress.md'),
     ].filter(Boolean),
   };
+
+  // Internal/developer reference pages remain routable by direct link,
+  // but stay out of the public reader sidebar & /directory sitemap.
+  const INTERNAL_NON_SIDEBAR = new Set([
+    'paths/agent-mvp/0-3-parenting-weekly-plan.md',
+    'paths/reading-progress.md',
+  ]);
+  for (const rel of INTERNAL_NON_SIDEBAR) placed.add(rel);
 
   const sidebar = [
     {

@@ -60,10 +60,10 @@ export default defineConfig({
 
     nav: [
       { text: '全站目录', link: '/directory' },
-      { text: '0–3 岁育儿', link: '/stages/family/parenting/0-3/' },
-      { text: '育儿指导', link: '/stages/family/parenting/' },
-      { text: '兴趣课程', link: '/interests/' },
-      { text: '人生阶段', link: '/stages/' },
+      { text: '0–18 岁育儿', link: '/stages/family/parenting/' },
+      { text: '青春期自读', link: '/stages/14-18/' },
+      { text: '差异化探索', link: '/interests/' },
+      { text: '学习画像', link: '/paths/learning/profiles/' },
       { text: '资料来源', link: '/references/' },
     ],
 

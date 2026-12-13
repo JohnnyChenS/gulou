@@ -12,7 +12,10 @@ tags: [自然科学, 博物观察, 科学实验, 科学思维, 差异化探索]
 agent_use:
   primary_user: parent_and_youth
   scope_domain: youth_exploration
-  medical_risk_level: none
+  medical_risk_level: moderate
+  urgent_red_flags:
+    - 严禁混合 84 消毒液与洁厕灵（产生剧毒氯气）或做干冰密封瓶爆炸实验；吸入有毒气体或眼部溅入化学物立即通风/大量清水冲洗并拨打 120
+    - 严禁肉眼或普通望远镜直视太阳；野外严禁采食野生蘑菇或陌生野果，疑似误食立即带样本急诊
   applies_to:
     age_range: 6-18y
     stage: 学龄与青春期差异化探索

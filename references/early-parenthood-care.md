@@ -10,17 +10,6 @@
 - 资料核对与产科、儿科、哺乳、营养及心理专业复核是不同步骤。教程保持 `review_status: draft`；下方为 2026-09-17 的历史来源记录，不代表此后的全库编辑结果。2026-10-05 的章节与专题改写分别保留相邻引用和核对说明，未因此取得新的专业审定。
 - 引文采用机构／作者、年份、题名、链接和检索日期的记录方式。只有本次检索明确取得的发布日期或更新年份才填年份，其他动态页记为 `n.d.`，不把检索日期当成发布日期。NHS 下属机构署实际机构名；AAP 网站转载的 Schmitt 症状指引不写成 AAP 原创指南。
 
-## 本次审核发现与修订对应
-
-| 原入口的不足 | 本次正文怎样补足 |
-|---|---|
-| 主要是主题链接，零经验读者难以知道先后顺序 | 保留原地址，增加产前八周到满六个月的时间线与页内操作目录 |
-| 产前准备与生产当天之间缺少连续说明 | 增加到院条件、破水处理、产程词语、陪产任务与医疗沟通 |
-| 产妇身体照护和营养不够具体 | 增加恶露、会阴／剖宫产伤口、排泄、乳房、活动、饮食、心理与复查 |
-| 回家后多项护理仍需跳转才能开始 | 正文给出抱放、喂奶、冲奶储奶、睡眠、尿布、洗澡、测温的基本步骤 |
-| 危险情形容易被放进“再观察”一类 | 提前列急救和就诊信号，突出低月龄发热、绿色呕吐、早发黄疸和产妇警示 |
-| 早期成长引导与后续阶段混排 | 到六个月只讲安全空间、回应和月龄观察；后续转入现有专题 |
-
 ## 需要保留条件的建议
 
 | 主题 | 保留的适用条件与解释 |
@@ -134,7 +123,7 @@
 
 49. American Academy of Pediatrics. (n.d.). *[Your Preemie's Growth & Developmental Milestones](https://www.healthychildren.org/english/ages-stages/baby/preemie/pages/preemie-milestones.aspx)*. 中文主题：AAP：早产宝宝矫正月龄。
 
-50. Schmitt Pediatric Guidelines. (n.d.). *[Swallowed Foreign Object](https://www.healthychildren.org/English/tips-tools/symptom-checker/IFrame/Pages/symptomviewer.aspx?symptom=Swallowed+Foreign+Object)*. 中文主题：AAP：误吞异物。
+50. Schmitt Pediatric Guidelines. (n.d.). *[Swallowed Foreign Object](https://www.healthychildren.org/English/tips-tools/symptom-checker/IFrame/Pages/symptomviewer.aspx?symptom=Swallowed+Foreign+Object)*. 中文主题：Schmitt 儿科症状指引（AAP 网站转载）：误吞异物。
 
 51. Centers for Disease Control and Prevention. (2026). *[When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)*. 中文主题：CDC：何时、如何开始辅食。
 
