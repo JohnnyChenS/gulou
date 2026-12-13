@@ -544,6 +544,7 @@ function buildSidebarTree(allPagesByRel) {
       items: [
         { text: '全站目录总览', link: '/directory' },
         pageItem('paths/_index.md', '按处境选起点'),
+        { text: '免责声明与使用须知', link: '/disclaimer' },
       ].filter(Boolean),
     },
     parentingSection,
@@ -731,8 +732,12 @@ function main() {
     }
   }
 
-  // Copy home.md -> content/index.md
+  // Copy home.md -> content/index.md & disclaimer.md -> content/disclaimer.md
   fs.copyFileSync(path.join(WEBSITE, 'home.md'), path.join(CONTENT_OUT, 'index.md'));
+  const disclaimerSrc = path.join(WEBSITE, 'disclaimer.md');
+  if (fs.existsSync(disclaimerSrc)) {
+    fs.copyFileSync(disclaimerSrc, path.join(CONTENT_OUT, 'disclaimer.md'));
+  }
 
   // Collect all source markdown & asset files
   const allMd = [];

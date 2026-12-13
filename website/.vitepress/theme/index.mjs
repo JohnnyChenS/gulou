@@ -1,6 +1,7 @@
 import { h } from 'vue';
 import DefaultTheme from 'vitepress/theme';
 import PageMeta from './PageMeta.vue';
+import GlobalDisclaimer from './GlobalDisclaimer.vue';
 import { cjkTokenize } from '../cjk-tokenize.mjs';
 import './custom.css';
 
@@ -9,6 +10,7 @@ export default {
   Layout() {
     return h(DefaultTheme.Layout, null, {
       'doc-before': () => h(PageMeta),
+      'doc-footer-before': () => h(GlobalDisclaimer),
     });
   },
   enhanceApp({ siteData }) {

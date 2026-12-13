@@ -73,6 +73,16 @@
   color: var(--vp-c-warning-1);
 }
 
+.gulou-pill-ai {
+  text-decoration: none;
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+}
+
+.gulou-pill-ai:hover {
+  text-decoration: underline;
+}
+
 .gulou-meta-link {
   margin-left: auto;
   color: var(--vp-c-text-2);
@@ -103,6 +113,42 @@
   margin: 8px 0 0;
   color: var(--vp-c-text-3);
   font-size: 12px;
+}
+
+.gulou-health-hint a {
+  color: var(--vp-c-brand-1);
+  text-decoration: none;
+}
+
+.gulou-health-hint a:hover {
+  text-decoration: underline;
+}
+
+/* Global disclaimer banner at bottom of every doc page */
+.gulou-global-disclaimer {
+  margin: 32px 0 16px;
+  padding: 12px 16px;
+  border-left: 3px solid var(--vp-c-warning-1);
+  border-radius: 6px;
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-2);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.gulou-global-disclaimer p {
+  margin: 0;
+}
+
+.gulou-global-disclaimer a {
+  color: var(--vp-c-brand-1);
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.gulou-global-disclaimer a:hover {
+  text-decoration: underline;
 }
 
 /* Make sidebar tree easy to scan when expanded */

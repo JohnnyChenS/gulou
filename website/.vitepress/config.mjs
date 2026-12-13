@@ -127,7 +127,7 @@ export default defineConfig({
     ],
 
     footer: {
-      message: '基于 CC BY-SA 4.0 协议开放共享 · 内容仅供参考，医疗问题请以专业医嘱为准',
+      message: '本站内容由 AI 辅助结合公开资料整理，仅供科普参考，医疗请遵医嘱 · <a href="/disclaimer">完整免责声明与使用须知</a> · CC BY-SA 4.0',
       copyright: '鼓楼成长知识库 · gulou.school',
     },
   },

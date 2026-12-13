@@ -16,9 +16,17 @@ const statusLabel = computed(() => {
   return s ? (STATUS_LABELS[s] || s) : '';
 });
 
-const isParentingOrHealth = computed(() => {
+const isHealthOrSafety = computed(() => {
   const rel = String(frontmatter.value.sourceRel || '');
-  return rel.startsWith('stages/家庭期') || rel.startsWith('paths/parenting');
+  return (
+    rel.startsWith('stages/家庭期') ||
+    rel.startsWith('stages/青春期') ||
+    rel.startsWith('stages/老年期') ||
+    rel.startsWith('interests/sports-and-outdoors') ||
+    rel.startsWith('interests/making-and-engineering') ||
+    rel.startsWith('interests/science-and-nature') ||
+    rel.startsWith('interests/business-and-society')
+  );
 });
 
 const editUrl = computed(() => {
@@ -28,7 +36,7 @@ const editUrl = computed(() => {
 });
 
 const hasMeta = computed(() =>
-  Boolean(frontmatter.value.ageRange || statusLabel.value || frontmatter.value.sourceCheckNote),
+  Boolean(frontmatter.value.ageRange || statusLabel.value || frontmatter.value.sourceCheckNote || editUrl.value),
 );
 </script>
 
@@ -45,6 +53,9 @@ const hasMeta = computed(() =>
       >
         {{ statusLabel }}
       </span>
+      <a href="/disclaimer" class="gulou-pill gulou-pill-ai">
+        AI 辅助整理 · 使用边界
+      </a>
       <a
         v-if="editUrl"
         :href="editUrl"
@@ -61,8 +72,8 @@ const hasMeta = computed(() =>
       <p>{{ frontmatter.sourceCheckNote }}</p>
     </details>
 
-    <p v-if="isParentingOrHealth" class="gulou-health-hint">
-      科普与照料参考，不替代临床诊疗；遇到急症或明显异常请优先联系医护。
+    <p v-if="isHealthOrSafety" class="gulou-health-hint">
+      科普与思路参考，不替代临床诊疗、心理干预或法律意见；遇到急症或明显异常请优先联系专业人员（<a href="/disclaimer">详见免责声明</a>）。
     </p>
   </div>
 </template>

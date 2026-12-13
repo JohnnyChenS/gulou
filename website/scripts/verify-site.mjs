@@ -22,7 +22,7 @@ function assert(cond, msg) {
 console.log('Verifying built VitePress site...');
 
 // 1. Core files & static assets
-for (const file of ['index.html', 'directory.html', 'CNAME', 'favicon.png', 'logo.png', 'api/knowledge-index.json']) {
+for (const file of ['index.html', 'directory.html', 'disclaimer.html', 'CNAME', 'favicon.png', 'logo.png', 'api/knowledge-index.json']) {
   assert(fs.existsSync(path.join(SITE, file)), `Missing built file: ${file}`);
 }
 
