@@ -7,7 +7,7 @@ age_range: 0-6y
 difficulty: foundational
 review_status: draft
 references:
-  - Krashen, S. D. (1985). The Input Hypothesis. Longman.
+  - Kuhl, P. K., Tsao, F. M., & Liu, H. M. (2003). Foreign-language experience in infancy: Effects of short-term exposure and social interaction on phonetic learning. PNAS, 100(15), 9096-9101.
   - Hoff, E. (2018). Bilingual development in children of immigrant families. Child Development Perspectives, 12(2), 80-86.
   - American Academy of Pediatrics. Media and Young Minds.
 tags: [英语启蒙, 家庭双语, 可理解输入, 英文绘本, 儿歌]
@@ -21,7 +21,7 @@ tags: [英语启蒙, 家庭双语, 可理解输入, 英文绘本, 儿歌]
 
 3 岁前后的孩子刚在建中文表达。如果大人拿着单词卡反复考“苹果英文怎么说？快说一遍！”，孩子很快就会把英语和“被考试的压力”绑定在一起。
 
-二语习得研究早已证实，孩子开口前都需要一段长短不一的**沉默吸收期**。听得懂、指得对、跟着歌谣晃身体，就是扎实的进步。
+不少低龄孩子在开口前，会先经历一段长短不一的“听懂但先不说”的吸收期。听得懂、指得对、跟着歌谣晃身体，就是扎实的进步。
 
 ## 4 个零压力的家庭启蒙玩法
 
@@ -39,8 +39,9 @@ tags: [英语启蒙, 家庭双语, 可理解输入, 英文绘本, 儿歌]
 2. **陪在旁边一起听、一起笑、指着图互动**，让孩子把英语和温暖的亲子时光连在一起。
 
 > [!TIP]
-> **记住屏幕底线与母语优先**
-> 2 岁以下尽量以真人互动、实体绘本和纯音频为主，避免独自刷屏幕；3–6 岁参考[3–6 岁屏幕与家庭节奏](../../../stages/家庭期（25-45岁）/育儿指导/3-6岁/认知与心理/screen-time-01.md)。任何时候，中文母语的深度交流都是第一优先级。
+> **0–2 岁与 3–6 岁做法不同，且母语永远优先**
+> - **0–2 岁**：研究（Kuhl et al., 2003）证实，2 岁前仅靠被动播录音或屏幕极难习得二语语音，必须以**真人面对面互动和实体绘本**为主，避免独自刷屏。
+> - **3–6 岁**：可逐步加入点读绘本、原版儿歌音频与短时陪看动画（参考[3–6 岁屏幕管理](../../../stages/家庭期（25-45岁）/育儿指导/3-6岁/认知与心理/screen-time-01.md)）。任何时候，中文母语的深度交流都是第一优先级。
 
 ## 什么时候可以平滑迈入下一阶
 
