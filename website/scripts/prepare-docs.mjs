@@ -503,18 +503,18 @@ function buildSidebarTree(allPagesByRel) {
     ].filter(Boolean),
   };
 
-  // 5. 人生其他阶段（概览）
+  // 5. 人生其他阶段（建设中）
   const lifeStagesSection = {
-    text: '人生其他阶段（概览）',
+    text: '人生其他阶段（🚧 建设中）',
     collapsed: true,
     items: [
-      pageItem('stages/_index.md', '按当前处境开始'),
-      pageItem('stages/大学期（18-22岁）/_index.md', '大学期（18–22 岁）'),
-      pageItem('stages/职场开始（22-28岁）/_index.md', '职场开始（22–28 岁）'),
-      pageItem('stages/家庭期（25-45岁）/_index.md', '家庭期（25–45 岁）'),
-      pageItem('stages/职场发展（28-40岁）/_index.md', '职场发展（28–40 岁）'),
-      pageItem('stages/中年期（40-60岁）/_index.md', '中年期（40–60 岁）'),
-      pageItem('stages/老年期（60+岁）/_index.md', '老年期（60+ 岁）'),
+      pageItem('stages/_index.md', '人生阶段总览'),
+      pageItem('stages/大学期（18-22岁）/_index.md', '大学期（18–22 岁 · 建设中）'),
+      pageItem('stages/职场开始（22-28岁）/_index.md', '职场开始（22–28 岁 · 建设中）'),
+      pageItem('stages/家庭期（25-45岁）/_index.md', '家庭期（25–45 岁 · 育儿已完备）'),
+      pageItem('stages/职场发展（28-40岁）/_index.md', '职场发展（28–40 岁 · 建设中）'),
+      pageItem('stages/中年期（40-60岁）/_index.md', '中年期（40–60 岁 · 建设中）'),
+      pageItem('stages/老年期（60+岁）/_index.md', '老年期（60+ 岁 · 建设中）'),
       pageItem('stages/老年期（60+岁）/认知保持/brain-health-01.md', '老年脑健康与认知保持'),
     ].filter(Boolean),
   };
@@ -793,6 +793,7 @@ function main() {
       description: page.description,
       ageRange: formatAgeRange(page.fm.age_range),
       reviewStatus: page.fm.review_status || '',
+      contentStatus: page.fm.content_status || '',
       sourceCheckNote: page.fm.source_check_note || '',
       sourceRel: page.rel,
     };

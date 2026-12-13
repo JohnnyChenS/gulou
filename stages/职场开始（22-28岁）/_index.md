@@ -3,9 +3,14 @@ stage: "career-start"
 stage_name: 职场开始
 age_range: 22-28岁
 review_status: draft
+content_status: wip
 ---
 
 # 职场开始（22–28 岁）
+
+> [!NOTE]
+> **🚧 本阶段处于建设中（当前仅框架概览）**
+> 本页仅提供入门工作框架，尚无完整分专题正文。当前可直接阅读已完备的[成年人英语与全球视野精进](../../interests/language/英语学习/adult-vision.md)。
 
 > **核心一句话**：从校园走进职场，最大变化是任务不再有标准题面。学会**先对齐预期、再快速交初稿、用具体问题求助**，比闷头加班管用十倍。
 

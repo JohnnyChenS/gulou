@@ -73,6 +73,12 @@
   color: var(--vp-c-warning-1);
 }
 
+.gulou-pill-wip {
+  background: var(--vp-c-danger-soft);
+  color: var(--vp-c-danger-1);
+  font-weight: 600;
+}
+
 .gulou-pill-ai {
   text-decoration: none;
   background: var(--vp-c-brand-soft);

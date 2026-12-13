@@ -11,9 +11,19 @@ const STATUS_LABELS = {
   published: '已发布',
 };
 
+const CONTENT_STATUS_LABELS = {
+  wip: '🚧 建设中（当前仅框架概览）',
+  partial: '🚧 部分建设中',
+};
+
 const statusLabel = computed(() => {
   const s = frontmatter.value.reviewStatus;
   return s ? (STATUS_LABELS[s] || s) : '';
+});
+
+const contentStatusLabel = computed(() => {
+  const c = frontmatter.value.contentStatus;
+  return c ? (CONTENT_STATUS_LABELS[c] || '') : '';
 });
 
 const isHealthOrSafety = computed(() => {
@@ -36,7 +46,13 @@ const editUrl = computed(() => {
 });
 
 const hasMeta = computed(() =>
-  Boolean(frontmatter.value.ageRange || statusLabel.value || frontmatter.value.sourceCheckNote || editUrl.value),
+  Boolean(
+    frontmatter.value.ageRange ||
+    statusLabel.value ||
+    contentStatusLabel.value ||
+    frontmatter.value.sourceCheckNote ||
+    editUrl.value,
+  ),
 );
 </script>
 
@@ -45,6 +61,12 @@ const hasMeta = computed(() =>
     <div class="gulou-meta-pills">
       <span v-if="frontmatter.ageRange" class="gulou-pill">
         适用范围：{{ frontmatter.ageRange }}
+      </span>
+      <span
+        v-if="contentStatusLabel"
+        class="gulou-pill gulou-pill-wip"
+      >
+        {{ contentStatusLabel }}
       </span>
       <span
         v-if="statusLabel"

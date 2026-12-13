@@ -3,9 +3,14 @@ stage: "university"
 stage_name: 大学期
 age_range: 18-22岁
 review_status: draft
+content_status: wip
 ---
 
 # 大学期（18–22 岁）
+
+> [!NOTE]
+> **🚧 本阶段处于建设中（当前仅框架概览）**
+> 本页仅提供大方向提醒，尚无完整分专题正文。当前可直接阅读已完备的[成年人英语与全球视野精进](../../interests/language/英语学习/adult-vision.md)和[青春期自我探索四章](../青春期（14-18岁）/身份探索/01-not-sure-what-i-like.md)。
 
 > **核心一句话**：离开高中统一课表后，没人再替你排日程。大学四年最值钱的底座，是学会**把一个真实任务做完整**、用低成本试错职业方向，并守住健康与人际边界。
 
