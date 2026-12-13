@@ -15,7 +15,7 @@ references:
   - CDC. Burn Prevention and Water Safety for Children. https://www.cdc.gov/drowning/prevention/index.html
   - 中华人民共和国《未成年人保护法》（2020 年修订，第十八条：配备儿童安全座椅）
 tags: [居家安全, 安全座椅, 防溺水, 防烫伤, 防误食, 防跌落]
-related_prompts: [0-3-dailycare-bathing-care-01, 0-3-dailycare-newborn-sleep-01]
+related_prompts: [0-3-dailycare-bathing-01, 0-3-dailycare-sleep-01]
 ---
 
 # 儿童居家与出行安全（0–6 岁）：靠改环境，不靠拼运气

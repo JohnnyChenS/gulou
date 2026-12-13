@@ -127,6 +127,6 @@ agent_use:
 ## 延伸探索
 
 - [精细动作](fine-motor-01.md) — 抓握、传递和自主操作的安全机会
-- [感觉统合](sensory-integration-01.md) — 感觉与动作探索的关系
+- [感觉体验与日常适应](sensory-integration-01.md) — 感觉与动作探索的关系
 - [新生儿睡眠](../日常护理/newborn-sleep-01.md) — 俯卧活动与安全睡眠要分开理解
 - [3–6 岁基本动作技能](../../3-6岁/身体能力/basic-movement-01.md) — 从自由活动过渡到更丰富的运动游戏

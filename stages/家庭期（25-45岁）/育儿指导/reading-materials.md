@@ -108,7 +108,7 @@ references:
 
 > [!TIP]
 > **6–12 岁自主选书“五指法则”**
-> 翻开任意一页让孩子试读。每遇到 1 个不懂的词，就竖起 1 根手指。**2–3 根手指**难度最舒服。**5 根全竖起**说明偏难，建议由家长朗读或换简单点的版本。
+> 翻开书里一页约 100–200 字的正文让孩子试读。每遇到 1 个不懂的词，就竖起 1 根手指。**2–3 根手指**难度最舒服。**5 根全竖起**说明偏难，建议由家长朗读或换简单点的版本。
 
 | 类型 | 精选书目 | 读法建议 |
 | --- | --- | --- |
@@ -152,7 +152,7 @@ references:
 | [《美国儿科学会育儿百科》](https://publications.aap.org/aapbooks/book/768/Caring-for-Your-Baby-and-Young-Child-Birth-to-Age) | 美国儿科学会（AAP） | 0–5 岁最稳的医学与日常护理查阅手册（接种与用药同时遵国内现行医嘱）。 |
 | [《朗读手册》](https://www.penguinrandomhouse.com/books/isbn/9780143133797) | Jim Trelease | 想知道“怎么让孩子爱上读书”、如何坚持朗读到小学高年级时翻。 |
 | [《如何说孩子才会听，怎么听孩子才肯说》](https://www.simonandschuster.com/books/How-to-Talk-So-Kids-Will-Listen-Listen-So-Kids-Will-Talk/Adele-Faber/The-How-To-Talk-Series/9781451663877) | Adele Faber / Elaine Mazlish | 3 岁以后亲子沟通老吵架、讲道理没用时，拿来学“先接情绪再定边界”。 |
-| 《正面管教》或《自驱型成长》 | Jane Nelsen / William Stixrud | 6–18 岁处理规则边界、学习内驱力与青春期放手时做参考。 |
+| 《正面管教》或《自驱型成长》 | Jane Nelsen / William Stixrud & Ned Johnson | 6–18 岁处理规则边界、学习内驱力与青春期放手时做参考。 |
 
 ---
 

@@ -61,5 +61,5 @@ source_check_note: 依据本章列明的公开资料整理；尚未完成逐条�
 - [CDC：4 个月发展观察](https://www.cdc.gov/act-early/milestones/4-months.html)
 - [CDC：6 个月发展观察](https://www.cdc.gov/act-early/milestones/6-months.html)
 - [AAP：安全睡眠](https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx)
-- [AAP：开始辅食的准备信号](https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Starting-Solid-Foods.aspx?nfstatusdescripQuestions=nfstatusdescripQuestions)
+- [AAP：开始辅食的准备信号](https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Starting-Solid-Foods.aspx)
 - [母婴急症求助卡](../../emergency-safety.md#safety)

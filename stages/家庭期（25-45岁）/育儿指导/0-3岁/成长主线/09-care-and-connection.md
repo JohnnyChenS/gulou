@@ -8,7 +8,7 @@ source_checked_at: "2026-10-05"
 source_check_note: 核对了本章列明的 WHO、UNICEF、Harvard 与 NHS 关于回应式照料、来回互动及安全接触的资料；尚未完成专业复核。
 references:
   - "WHO, UNICEF, World Bank Group. Nurturing care for early childhood development. https://www.who.int/publications/i/item/9789241514064"
-  - "WHO. Improving early childhood development: WHO guideline. https://www.who.int/publications/i/item/97892400020986"
+  - "WHO. Improving early childhood development: WHO guideline. https://www.who.int/publications/i/item/9789240002098"
   - "UNICEF Parenting. Playtime, anytime! https://www.unicef.org/parenting/child-care/playtime-anytime"
   - "Harvard Center on the Developing Child. Serve and Return. https://developingchild.harvard.edu/key-concept/serve-and-return/"
   - "NHS. Understanding your baby. https://www.nhs.uk/best-start-in-life/baby/baby-basics/bonding-with-your-baby/understanding-your-baby/"

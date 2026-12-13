@@ -9,7 +9,7 @@ difficulty: foundational
 review_status: draft
 references:
   - National Institute of Mental Health. Teen Depression: More Than Just Moodiness. https://www.nimh.nih.gov/health/publications/teen-depression
-  - 国家卫生健康委员会 (2023). 《全面加强和改进新时代学生心理健康工作专项行动计划（2023—2025年）》.
+  - 中华人民共和国教育部等十七部门 (2023). 《全面加强和改进新时代学生心理健康工作专项行动计划（2023—2025年）》.
   - Kearney, C. A. (2008). School absenteeism and school refusal behavior in youth. Clinical Psychology Review, 28(3), 451-471.
 tags: [厌学, 拒学, 早期抑郁, 焦虑, 躯体化, 初中心理]
 related_prompts: [12-14-core-puberty-communication-01, 14-18-core-adolescent-mental-health-01]

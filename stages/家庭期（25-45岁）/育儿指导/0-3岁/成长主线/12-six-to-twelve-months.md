@@ -61,7 +61,7 @@ source_check_note: 依据本章列明的公开资料和既有口部运动与进�
 - [这个阶段怎样选玩具、居家游戏与户外活动](../../play-materials.md#months-6-12)
 - [WHO：辅食添加](https://www.who.int/health-topics/complementary-feeding)
 - [WHO：婴幼儿喂养](https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding)
-- [AAP：开始辅食的准备信号与窒息风险](https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Starting-Solid-Foods.aspx?nfstatusdescripQuestions=nfstatusdescripQuestions)
+- [AAP：开始辅食的准备信号与窒息风险](https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Starting-Solid-Foods.aspx)
 - [AAP：婴儿过敏原添加](https://www.healthychildren.org/English/healthy-living/nutrition/Pages/when-to-introduce-egg-peanut-butter-and-other-common-food-allergy-prevention-tips.aspx)
 - [NHS：婴儿食物过敏](https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/food-allergies/)
 - [NHS：Choking 与 gagging](https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/choking-and-gagging-on-food/)
