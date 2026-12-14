@@ -8,7 +8,8 @@ hero:
   text: 养育孩子，也认识自己
   tagline: “鼓楼”谐音 grow（成长）。开放、循证、可检索的成长知识底座——在学校教育之外，借助 AI 探索多元差异化成长路径，长期支撑人的一生。
   image:
-    src: /logo-hero.png
+    light: /logo-light.svg
+    dark: /logo-dark.svg
     alt: 鼓楼
   actions:
     - theme: brand

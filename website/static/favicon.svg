@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 104 104" fill="none">
+  <style>
+    .bg { fill: #111111; }
+    .fg-stroke { stroke: #FFFFFF; }
+    .fg-fill { fill: #FFFFFF; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #F4F4F5; }
+      .fg-stroke { stroke: #141416; }
+      .fg-fill { fill: #141416; }
+    }
+  </style>
+  <rect class="bg" x="8" y="8" width="104" height="104" rx="24"/>
+  <g transform="rotate(-20 60 58)">
+    <circle class="fg-stroke" cx="60" cy="49" r="20" stroke-width="6.5"/>
+    <path class="fg-stroke" d="M 40 49 Q 26 45 29 31.5" stroke-width="3.8" stroke-linecap="round"/>
+    <path class="fg-stroke" d="M 80 49 Q 94 53 91 66.5" stroke-width="3.8" stroke-linecap="round"/>
+    <circle class="fg-fill" cx="29.5" cy="29.5" r="5.8"/>
+    <circle class="fg-fill" cx="90.5" cy="68.5" r="5.8"/>
+    <path class="fg-fill" d="M 57 68.5 L 63 68.5 L 64.4 97.5 A 4.4 4.4 0 0 1 55.6 97.5 Z"/>
+  </g>
+</svg>

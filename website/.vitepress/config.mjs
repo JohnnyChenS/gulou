@@ -25,7 +25,9 @@ export default defineConfig({
   ignoreDeadLinks: false,
 
   head: [
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: `${base.replace(/\/$/, '')}/favicon.svg` }],
     ['link', { rel: 'icon', type: 'image/png', href: `${base.replace(/\/$/, '')}/favicon.png` }],
+    ['link', { rel: 'apple-touch-icon', href: `${base.replace(/\/$/, '')}/logo.png` }],
   ],
 
   markdown: {
@@ -55,7 +57,11 @@ export default defineConfig({
   },
 
   themeConfig: {
-    logo: '/logo.png',
+    logo: {
+      light: '/logo-light.svg',
+      dark: '/logo-dark.svg',
+      alt: '鼓楼',
+    },
     siteTitle: '鼓楼',
 
     nav: [
