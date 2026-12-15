@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vitepress';
 import { cjkTokenize } from './cjk-tokenize.mjs';
+import { SITE_INTEGRATIONS, SITE_ORIGIN } from './site-integrations.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -13,6 +14,43 @@ const sidebar = fs.existsSync(sidebarPath)
   : [];
 
 const base = process.env.BASE_PATH || '/';
+const cleanBase = base.replace(/\/$/, '');
+
+const extraHead = [];
+if (SITE_INTEGRATIONS.baiduSiteVerification) {
+  extraHead.push(['meta', { name: 'baidu-site-verification', content: SITE_INTEGRATIONS.baiduSiteVerification }]);
+}
+if (SITE_INTEGRATIONS.bingSiteVerification) {
+  extraHead.push(['meta', { name: 'msvalidate.01', content: SITE_INTEGRATIONS.bingSiteVerification }]);
+}
+if (SITE_INTEGRATIONS.googleSiteVerification) {
+  extraHead.push(['meta', { name: 'google-site-verification', content: SITE_INTEGRATIONS.googleSiteVerification }]);
+}
+if (/^[a-zA-Z0-9_-]{8,64}$/.test(SITE_INTEGRATIONS.baiduTongjiId)) {
+  const hmId = SITE_INTEGRATIONS.baiduTongjiId;
+  extraHead.push([
+    'script',
+    {},
+    `if (location.hostname === 'gulou.school' || location.hostname === 'www.gulou.school') {
+  window._hmt = window._hmt || [];
+  (function () {
+    var hm = document.createElement('script');
+    hm.src = 'https://hm.baidu.com/hm.js?${hmId}';
+    hm.async = true;
+    var s = document.getElementsByTagName('script')[0];
+    s.parentNode.insertBefore(hm, s);
+  })();
+}`,
+  ]);
+}
+
+function buildCanonicalUrl(relativePath) {
+  const clean = String(relativePath || '').replace(/\\/g, '/');
+  if (!clean || clean === 'index.md') return `${SITE_ORIGIN}/`;
+  if (clean.endsWith('/index.md')) return `${SITE_ORIGIN}/${clean.slice(0, -'index.md'.length)}`;
+  if (clean.endsWith('.md')) return `${SITE_ORIGIN}/${clean.slice(0, -3)}`;
+  return `${SITE_ORIGIN}/${clean}`;
+}
 
 export default defineConfig({
   lang: 'zh-CN',
@@ -24,11 +62,75 @@ export default defineConfig({
   cleanUrls: true,
   ignoreDeadLinks: false,
 
+  sitemap: {
+    hostname: SITE_ORIGIN,
+    transformItems(items) {
+      return items.filter(
+        item =>
+          !item.url.startsWith('paths/agent-mvp/') &&
+          item.url !== 'paths/reading-progress',
+      );
+    },
+  },
+
   head: [
-    ['link', { rel: 'icon', type: 'image/svg+xml', href: `${base.replace(/\/$/, '')}/favicon.svg` }],
-    ['link', { rel: 'icon', type: 'image/png', href: `${base.replace(/\/$/, '')}/favicon.png` }],
-    ['link', { rel: 'apple-touch-icon', href: `${base.replace(/\/$/, '')}/logo.png` }],
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: `${cleanBase}/favicon.svg` }],
+    ['link', { rel: 'icon', type: 'image/png', href: `${cleanBase}/favicon.png` }],
+    ['link', { rel: 'apple-touch-icon', href: `${cleanBase}/logo.png` }],
+    ...extraHead,
   ],
+
+  transformHead({ pageData }) {
+    if (pageData.isNotFound) return;
+    const isHome = pageData.relativePath === 'index.md';
+    const canonical = buildCanonicalUrl(pageData.relativePath);
+    const title = isHome
+      ? '鼓楼 — 覆盖全人生阶段的开放成长知识库'
+      : `${pageData.title || '鼓楼'} | 鼓楼`;
+    const description = (pageData.description || '覆盖全人生阶段的开放成长知识库 — 系统目录导航与全站检索').trim();
+    const ogImage = `${SITE_ORIGIN}/logo-hero.png`;
+
+    const jsonLd = isHome
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'WebSite',
+          name: '鼓楼成长知识库',
+          alternateName: '鼓楼',
+          url: `${SITE_ORIGIN}/`,
+          inLanguage: 'zh-CN',
+          description,
+        }
+      : {
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: pageData.title || '鼓楼',
+          description,
+          inLanguage: 'zh-CN',
+          mainEntityOfPage: canonical,
+          publisher: {
+            '@type': 'Organization',
+            name: '鼓楼成长知识库',
+            url: `${SITE_ORIGIN}/`,
+            logo: {
+              '@type': 'ImageObject',
+              url: ogImage,
+            },
+          },
+        };
+
+    return [
+      ['link', { rel: 'canonical', href: canonical }],
+      ['meta', { property: 'og:site_name', content: '鼓楼成长知识库' }],
+      ['meta', { property: 'og:locale', content: 'zh_CN' }],
+      ['meta', { property: 'og:type', content: isHome ? 'website' : 'article' }],
+      ['meta', { property: 'og:title', content: title }],
+      ['meta', { property: 'og:description', content: description }],
+      ['meta', { property: 'og:url', content: canonical }],
+      ['meta', { property: 'og:image', content: ogImage }],
+      ['meta', { name: 'twitter:card', content: 'summary' }],
+      ['script', { type: 'application/ld+json' }, JSON.stringify(jsonLd)],
+    ];
+  },
 
   markdown: {
     anchor: {

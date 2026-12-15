@@ -22,8 +22,24 @@ function assert(cond, msg) {
 console.log('Verifying built VitePress site...');
 
 // 1. Core files & static assets
-for (const file of ['index.html', 'directory.html', 'disclaimer.html', 'CNAME', 'favicon.svg', 'favicon.png', 'logo-light.svg', 'logo-dark.svg', 'logo.png', 'api/knowledge-index.json']) {
+for (const file of ['index.html', 'directory.html', 'disclaimer.html', 'CNAME', 'robots.txt', 'sitemap.xml', 'favicon.svg', 'favicon.png', 'logo-light.svg', 'logo-dark.svg', 'logo.png', 'api/knowledge-index.json']) {
   assert(fs.existsSync(path.join(SITE, file)), `Missing built file: ${file}`);
+}
+
+// 1a. SEO sitemap & canonical sanity checks
+const sitemapPath = path.join(SITE, 'sitemap.xml');
+if (fs.existsSync(sitemapPath)) {
+  const xml = fs.readFileSync(sitemapPath, 'utf8');
+  const urlMatches = xml.match(/<loc>https:\/\/gulou\.school\/[^<]*<\/loc>/g) || [];
+  assert(urlMatches.length >= 200, `Expected >= 200 URLs in sitemap.xml, got ${urlMatches.length}`);
+  console.log(`  ✓ Sitemap verified (${urlMatches.length} URLs)`);
+}
+const homeHtmlPath = path.join(SITE, 'index.html');
+if (fs.existsSync(homeHtmlPath)) {
+  const homeHtml = fs.readFileSync(homeHtmlPath, 'utf8');
+  assert(homeHtml.includes('rel="canonical"'), 'Home index.html missing canonical link');
+  assert(homeHtml.includes('property="og:title"'), 'Home index.html missing OpenGraph og:title');
+  assert(homeHtml.includes('application/ld+json'), 'Home index.html missing JSON-LD');
 }
 
 // 1b. Static knowledge index integrity (for AI agents & feed bots)

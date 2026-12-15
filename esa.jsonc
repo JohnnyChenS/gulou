@@ -1,0 +1,9 @@
+{
+  "name": "gulou-school",
+  "installCommand": "npm --prefix website ci",
+  "buildCommand": "npm --prefix website run build",
+  "assets": {
+    "directory": "./website/site",
+    "notFoundStrategy": "404Page"
+  }
+}

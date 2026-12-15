@@ -34,7 +34,13 @@ jobs:
 
       - name: Build site
         working-directory: website
-        run: BASE_PATH=/ npm run build
+        env:
+          BASE_PATH: /
+          VITE_BAIDU_TONGJI_ID: ${{ vars.VITE_BAIDU_TONGJI_ID }}
+          BAIDU_SITE_VERIFICATION: ${{ vars.BAIDU_SITE_VERIFICATION }}
+          BING_SITE_VERIFICATION: ${{ vars.BING_SITE_VERIFICATION }}
+          GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
+        run: npm run build
 
       - name: Verify built site
         working-directory: website
