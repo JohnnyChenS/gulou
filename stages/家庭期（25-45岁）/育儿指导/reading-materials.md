@@ -66,7 +66,7 @@ references:
 | --- | --- | --- |
 | [《棕色的熊、棕色的熊，你在看什么？》](https://eric-carle.com/eric-carle-book-gallery/brown-bear-brown-bear-what-do-you-see/) | Bill Martin Jr. / Eric Carle | 选厚纸板本。用抑扬顿挫的节奏念，不考颜色和动物名。 |
 | [《抱抱》](https://www.candlewick.com/9780763615765/hug/) | Jez Alborough (*Hug*) | 边读“抱抱”边真的抱一下宝宝，让语言和体温连在一起。 |
-| [《什么唱歌——给 0–3 岁的传统儿歌》](https://www.hsinyishop.com/products/h000000035073) | 中国传统童谣选编 | 挑简短拍手童谣，大人亲口唱。真人语调比点读按钮更能逗笑宝宝。 |
+| 《中国传统童谣书系》（挑《摇篮歌》《小老鼠上灯台》等分册） | 金波 主编（接力出版社） | 大陆书店与图书馆均可轻松买借。大人抱着亲口轻唱，真人节奏比点读按钮更能逗笑宝宝。 |
 
 <a id="months-6-12"></a>
 
