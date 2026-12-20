@@ -130,5 +130,6 @@ agent_use:
 
 - [AAP：新生儿洗澡建议](https://www.healthychildren.org/English/ages-stages/baby/bathing-skin-care/Pages/Bathing-Your-Newborn.aspx)、[AAP：脐带护理](https://www.healthychildren.org/English/ages-stages/baby/bathing-skin-care/pages/Umbilical-Cord-Care.aspx)、[WHO：照顾新生儿](https://www.who.int/tools/your-life-your-health/life-phase/newborns-and-children-under-5-years/caring-for-newborns)、[NHS：给宝宝洗澡](https://www.nhs.uk/best-start-in-life/baby/baby-basics/caring-for-your-baby/bathing-your-baby/)
 - [抱新生儿](holding-newborn-01.md) — 洗澡前后如何保持头颈和躯干支撑
+- [新生儿脱皮、常见红疹与皮肤护理](newborn-skin-care-01.md) — 区分生理性脱皮、常见红疹与就医红旗
 - [新生儿睡眠](newborn-sleep-01.md) — 清洁后如何回到安全睡眠安排
 - [安全依恋](../认知与心理/attachment-01.md) — 把清洁过程当作稳定回应和互动机会

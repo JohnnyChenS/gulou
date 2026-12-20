@@ -224,6 +224,7 @@ function buildSidebarTree(allPagesByRel) {
       'newborn-sleep-01.md',
       'colic-relief-01.md',
       'bathing-care-01.md',
+      'newborn-skin-care-01.md',
       'vaccination-guide-01.md',
       'fever-and-febrile-seizure-01.md',
       'complementary-feeding-and-oral-care-01.md',

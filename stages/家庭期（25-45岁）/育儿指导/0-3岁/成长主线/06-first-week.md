@@ -109,6 +109,6 @@ source_check_note: 依据 references/early-parenthood-care.md 汇集的 2026-09-
 ### 需要时再查
 
 - [母婴急症求助卡](../../emergency-safety.md#safety)
-- [哭闹快速排查](../日常护理/crying-checklist-01.md) · [肠胀气应对](../日常护理/colic-relief-01.md)
+- [哭闹快速排查](../日常护理/crying-checklist-01.md) · [肠胀气应对](../日常护理/colic-relief-01.md) · [新生儿脱皮与红疹](../日常护理/newborn-skin-care-01.md)
 - [睡眠剥夺应对](../../父母自身/产后调适/sleep-deprivation-01.md)
 - [0–3 岁总览与地图](../_index.md)
